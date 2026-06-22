@@ -59,9 +59,7 @@ def generate_data(total_rows: int, output_path: Path, batch_size: int = 10000):
     """
     output_path.parent.mkdir(parents=True, exist_ok=True)
 
-    print(f"🚀 开始生成 {total_rows:,} 行数据...")
-    print(f"📁 输出文件: {output_path}")
-    print(f"📦 批次大小: {batch_size:,}")
+    print(f"开始生成 {total_rows:,} 行数据...输出文件: {output_path.name}...批次大小: {batch_size:,}")
 
     start_time = datetime.datetime.now()
 
@@ -98,7 +96,6 @@ def generate_data(total_rows: int, output_path: Path, batch_size: int = 10000):
     print(f"   - 平均速度: {total_rows / total_time:,.0f} 行/秒")
 
 
-# ========== 入口 ==========
 
 if __name__ == "__main__":
     # 默认参数
@@ -111,7 +108,7 @@ if __name__ == "__main__":
         try:
             total_rows = int(sys.argv[1])
         except ValueError:
-            print(f"❌ 无效行数: {sys.argv[1]}")
+            print(f"无效行数: {sys.argv[1]}")
             sys.exit(1)
 
     if len(sys.argv) >= 3:
@@ -119,10 +116,10 @@ if __name__ == "__main__":
 
     # 参数校验
     if total_rows <= 0:
-        print("❌ 行数必须大于 0")
+        print("行数必须大于 0")
         sys.exit(1)
 
     if total_rows > 50_000_000:
-        print("⚠️ 警告: 超过 5000 万行，可能需要很长时间")
+        print("警告: 超过 5000 万行，可能需要很长时间")
 
     generate_data(total_rows, output_path)
