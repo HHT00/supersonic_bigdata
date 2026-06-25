@@ -1,22 +1,15 @@
 
-"""
-MySQL → StarRocks 全量 + 增量同步脚本
-用法：
-    python mysql_to_starrocks.py --mode full --table sales_order
-    python mysql_to_starrocks.py --mode incremental --table sales_order
-"""
-
-import argparse
-import csv
 import io
 import gzip
 import json
 import logging
 import sys
 import time
-from datetime import datetime
+from datetime import datetime, date
 from pathlib import Path
-from typing import List, Dict, Any, Optional
+from typing import List, Dict, Any, Optional,Generator
+from decimal import Decimal
+
 import pymysql
 import requests
 
@@ -29,7 +22,7 @@ MYSQL_CONF = {
     "password": "supersonic",
     "database": "biz_db",
     "charset": "utf8mb4",
-    "cursorclass": pymysql.cursors.DictCursor,
+    "cursorclass": pymysql.cursors.SSDictCursor,
 }
 
 #starrocks配置
@@ -84,15 +77,19 @@ def setup_logger(name: str = "sync") -> logging.Logger:
 
 logger = setup_logger()
 
+# 平台名称与对应表ID的映射
+platform_map = {'fact_trade1': 1, 'fact_trade2': 2, 'fact_trade3': 3, 'fact_trade4': 4, 'fact_trade5': 5, 'fact_trade6': 6, 'fact_trade7': 7}
 
-# ============================================================
-#  同步器核心类
-# ============================================================
-class StarRocksSyncer:
-    """MySQL → StarRocks 同步器"""
+#表格白名单
+ALLOWED_TABLES =['fact_trade1','fact_trade2','fact_trade3','fact_trade4','fact_trade5','fact_trade6','fact_trade7']
+ALLOWED_COLUMNS = ['user_id', 'user_name','product_id', 'product_name', 'category', 'price', 'buy_time','quantity','amount','user_city','user_gender','user_age']
+
+
+
+class mysql_to_StarRocks():
 
     def __init__(self):
-        self.mysql_conf = MYSQL_CONF.copy()
+        self.mysql_config = MYSQL_CONF.copy()
         self.sr_conf = STARROCKS_CONF.copy()
         self.conf = SYNC_CONF.copy()
 
@@ -103,67 +100,81 @@ class StarRocksSyncer:
         self.state_file = Path(self.conf["state_file"])
         self.state_file.parent.mkdir(parents=True, exist_ok=True)
 
-    # ---------- MySQL ----------
-    def _get_mysql_conn(self):
-        return pymysql.connect(**self.mysql_conf)
+    def get_mysql_client(self,conf):
+        return pymysql.connect(**conf)
 
-    def _get_columns(self, table: str) -> List[str]:
-        """获取表字段列表"""
-        conn = self._get_mysql_conn()
+    def get_row_names(self, table: str, conn: Optional[pymysql.connections.Connection] = None) -> List[str]:
+        if table not in ALLOWED_TABLES:
+            raise ValueError(f"table {table} is not allowed")
+
+        # 如果未传入连接，则创建新连接
+        should_close = False
+        if conn is None:
+            conn = pymysql.connect(**self.mysql_config)
+            should_close = True  # 标记该连接是由本方法内部创建的
+
         try:
-            with conn.cursor() as cur:
-                cur.execute(f"DESCRIBE {table}")
-                return [row["Field"] for row in cur.fetchall()]
+            with conn.cursor() as cursor:
+                cursor.execute(f"DESCRIBE {table}")
+                return [row['Field'] for row in cursor.fetchall()]
         finally:
-            conn.close()
+            if should_close and conn:  # 只有当连接是内部创建时，才进行关闭操作
+                conn.close()
 
-    def _fetch_rows(
-        self,
-        table: str,
-        columns: List[str],
-        where: str = "1=1",
-        order_by: str = "id",
-        limit: Optional[int] = None,
-    ) -> List[Dict]:
-        """分页读取 MySQL 数据"""
-        sql = f"SELECT {', '.join(columns)} FROM {table} WHERE {where} ORDER BY {order_by}"
-        if limit:
-            sql += f" LIMIT {limit}"
+    def _stream_rows(self,table:str,columns:List[str],platform_id:int,where:str="1=1",last_id:int =0,batch_size:int = 3)->Generator[Dict[str,Any],None,None]:
+        """" 分批读取mysql数据,table是表名，columns是表格里的字段集合，batch_size是一次取多少数据"""
+        if table not in ALLOWED_TABLES:
+            raise ValueError(f"table {table} is not allowed")
+        invaild_columns = set(columns) - set(ALLOWED_COLUMNS)
+        if invaild_columns:
+            raise ValueError(f"columns {invaild_columns} are not allowed")
+        sql=(
+            f"SELECT {platform_id} as 'platform_id',{','.join(columns)} "
+            f"FROM {table} "
+            f"WHERE {where} "
+        )
+        print(f"MYSQL query:{sql}")
+        with pymysql.connect(**self.mysql_config) as conn:
+            with conn.cursor() as cursor:
+                cursor.execute(sql)
+                while True:
 
-        logger.info(f"MySQL SQL: {sql}")
+                    rows = cursor.fetchmany(batch_size)
+                    if not rows:
+                        break
+                    yield rows
 
-        conn = self._get_mysql_conn()
-        try:
-            with conn.cursor() as cur:
-                cur.execute(sql)
-                rows = cur.fetchall()
-                logger.info(f"MySQL 读取: {len(rows)} 行")
-                return rows
-        finally:
-            conn.close()
 
-    # ---------- 数据转换 ----------
-    def _rows_to_csv_bytes(self, rows: List[Dict], columns: List[str]) -> bytes:
-        """Dict 列表 → CSV bytes（可选 Gzip）"""
+    def _rows_to_json_bytes(self, rows: List[Dict], columns: List[str]) -> bytes:
         buf = io.StringIO()
-        writer = csv.writer(buf)
         for row in rows:
-            values = [
-                "\\N" if row.get(col) is None else str(row[col])
-                for col in columns
-            ]
-            writer.writerow(values)
+            obj = {}
+            for col in columns:
+                val = row.get(col)
+                if val is None:
+                    obj[col] = None
+                elif isinstance(val, (datetime, date)):
+                    obj[col] = val.isoformat()
+                elif isinstance(val, Decimal):
+                    obj[col] = str(val)
+                else:
+                    obj[col] = val
+            buf.write(json.dumps(obj, ensure_ascii=False))
+            buf.write('\n')
+        raw = buf.getvalue().encode('utf-8')
+        print(raw)
+        if self.conf["compress"]:
+            return gzip.compress(raw)
+        return raw
 
-        raw = buf.getvalue().encode("utf-8")
-        return gzip.compress(raw) if self.conf["compress"] else raw
+        # ---------- StarRocks Stream Load ----------
 
-    # ---------- StarRocks Stream Load ----------
     def _stream_load(
-        self,
-        sr_table: str,
-        columns: List[str],
-        data: bytes,
-        label: str,
+            self,
+            sr_table: str,
+            columns: List[str],
+            data: bytes,
+            label: str,
     ) -> Dict:
         """单次 Stream Load（带重试）"""
         url = (
@@ -174,25 +185,35 @@ class StarRocksSyncer:
 
         headers = {
             "Expect": "100-continue",
-            "format": "csv",
-            "column_separator": ",",
-            "columns": ",".join(columns),
+            "format": "json",               # 改为 json
+            # "strip_outer_array": "true",
             "label": label,
             "max_filter_ratio": str(self.conf["max_filter_ratio"]),
-            "Content-Type": "text/plain; charset=utf-8",
+            "Content-Type": "application/json; charset=utf-8",
+            "Content-Length":str(len(data))
         }
         if self.conf["compress"]:
             headers["Content-Encoding"] = "gzip"
-
+        logger.info(f"请求头: {headers}")
         for attempt in range(1, self.conf["max_retries"] + 1):
             try:
                 logger.info(f"Stream Load [{attempt}/{self.conf['max_retries']}] label={label}")
                 resp = self.session.put(
                     url, data=data, headers=headers, auth=auth, timeout=(30, 300)
                 )
+                # 打印响应状态码和响应头
+                logger.info(f"响应状态码: {resp.status_code}")
+                logger.info(f"响应头: {dict(resp.headers)}")
                 result = resp.json()
-
+                logger.error(f"完整响应: {result}")  # 新增
+                try:
+                    error_resp = requests.get(result['ErrorURL'])
+                    error_content = error_resp.content.decode('gbk', errors='ignore')
+                    logger.error(f"详细错误内容: {error_content}")
+                except Exception as e:
+                    logger.error(f"获取错误日志失败: {e}")
                 if result.get("Status") == "Success":
+
                     loaded = result.get("NumberLoadedRows", 0)
                     logger.info(f"✅ 成功: {loaded} 行, {result.get('LoadTimeMs', 0)}ms")
                     return {"ok": True, "rows": loaded, "detail": result}
@@ -210,6 +231,7 @@ class StarRocksSyncer:
             except Exception as e:
                 logger.error(f"❌ 异常: {e}")
 
+
             if attempt < self.conf["max_retries"]:
                 backoff = self.conf["retry_delay"] * (2 ** (attempt - 1))
                 logger.info(f"🔄 {backoff}s 后重试...")
@@ -217,203 +239,24 @@ class StarRocksSyncer:
 
         return {"ok": False, "rows": 0, "detail": {"Message": "Exceeded max retries"}}
 
-    # ---------- 位点管理 ----------
-    def _load_state(self) -> Dict:
-        if self.state_file.exists():
-            return json.loads(self.state_file.read_text(encoding="utf-8"))
-        return {}
 
-    def _save_state(self, table: str, last_time: str):
-        state = self._load_state()
-        state[table] = {
-            "last_sync_time": last_time,
-            "updated_at": datetime.now().isoformat(),
-        }
-        self.state_file.write_text(
-            json.dumps(state, indent=2, ensure_ascii=False),
-            encoding="utf-8"
-        )
-        logger.info(f"💾 位点已保存: {table} → {last_time}")
+if __name__ == '__main__':
+    db1 = mysql_to_StarRocks()
+    # db1.conf["compress"] = False
+    for tablename in ALLOWED_TABLES:
+        columns = db1.get_row_names(tablename)
 
-    def _get_last_sync_time(self, table: str) -> Optional[str]:
-        state = self._load_state()
-        if table in state:
-            return state[table].get("last_sync_time")
-        return None
+        for i, rows in enumerate(db1._stream_rows(tablename, columns,platform_map[tablename])):
+            columns = ['platform_id'] + columns
+            label = f"ddd001_{i}_{int(time.time_ns())}"
+            json_bytes = db1._rows_to_json_bytes(rows, columns)
+            print(json_bytes)
 
-    # ---------- 获取 StarRocks 最大时间 ----------
-    def _get_sr_max_time(self, sr_table: str, time_col: str) -> Optional[str]:
-        """通过 MySQL 协议查 SR 的最大时间"""
-        try:
-            conn = pymysql.connect(
-                host=self.sr_conf["http_host"],
-                port=9030,
-                user=self.sr_conf["user"],
-                password=self.sr_conf["password"],
-                database=self.sr_conf["database"],
+            result = db1._stream_load(
+                "fact_trade",
+                columns,
+                json_bytes,
+                label
             )
-            with conn.cursor() as cur:
-                cur.execute(f"SELECT MAX(`{time_col}`) FROM `{sr_table}`")
-                result = cur.fetchone()
-                return result[0].strftime("%Y-%m-%d %H:%M:%S") if result and result[0] else None
-        except Exception as e:
-            logger.warning(f"无法获取 SR 最大时间: {e}")
-            return None
-        finally:
-            if 'conn' in locals():
-                conn.close()
 
-    # ============================================================
-    #  全量同步
-    # ============================================================
-    def full_sync(
-        self,
-        mysql_table: str,
-        sr_table: Optional[str] = None,
-        columns: Optional[List[str]] = None,
-        where: str = "1=1",
-    ):
-        sr_table = sr_table or mysql_table
-        columns = columns or self._get_columns(mysql_table)
-
-        logger.info(f"🚀 开始全量同步: {mysql_table} → {sr_table}")
-        logger.info(f"   列: {columns}")
-
-        rows = self._fetch_rows(mysql_table, columns, where)
-        if not rows:
-            logger.info("⚠️ 无数据可同步")
-            return
-
-        total_rows = len(rows)
-        total_loaded = 0
-        start = time.time()
-
-        batch_size = self.conf["batch_size"]
-        batches = []
-
-        for i in range(0, total_rows, batch_size):
-            batch = rows[i:i + batch_size]
-            label = f"full_{sr_table}_{datetime.now().strftime('%Y%m%d%H%M%S')}_{i // batch_size + 1}"
-            data = self._rows_to_csv_bytes(batch, columns)
-            batches.append((sr_table, columns, data, label, len(batch)))
-
-        # 并发导入
-        from concurrent.futures import ThreadPoolExecutor, as_completed
-
-        with ThreadPoolExecutor(max_workers=self.conf["max_workers"]) as executor:
-            futures = [
-                executor.submit(self._stream_load, t, c, d, l)
-                for t, c, d, l, _ in batches
-            ]
-
-            completed = 0
-            for future in as_completed(futures):
-                completed += 1
-                result = future.result()
-                total_loaded += result["rows"]
-                progress = completed / len(batches) * 100
-                logger.info(f"📊 进度: {completed}/{len(batches)} ({progress:.0f}%)")
-
-        duration = time.time() - start
-        rate = total_loaded / duration if duration > 0 else 0
-        logger.info(
-            f"✅ 全量同步完成: {total_loaded}/{total_rows} 行, "
-            f"{duration:.1f}s, {rate:,.0f} 行/秒"
-        )
-
-    # ============================================================
-    #  增量同步
-    # ============================================================
-    def incremental_sync(
-        self,
-        mysql_table: str,
-        sr_table: Optional[str] = None,
-        columns: Optional[List[str]] = None,
-        time_column: str = "update_time",
-    ):
-        sr_table = sr_table or mysql_table
-        columns = columns or self._get_columns(mysql_table)
-
-        # 获取上次同步时间（优先用位点文件，其次查 SR）
-        last_sync = self._get_last_sync_time(mysql_table)
-        if last_sync is None:
-            last_sync = self._get_sr_max_time(sr_table, time_column)
-            if last_sync is None:
-                logger.info("⚠️ 无上次同步记录，执行全量同步")
-                self.full_sync(mysql_table, sr_table, columns)
-                return
-
-        where = f"`{time_column}` > '{last_sync}'"
-        logger.info(f"🚀 增量同步: {mysql_table} → {sr_table}")
-        logger.info(f"   条件: {where}")
-
-        rows = self._fetch_rows(mysql_table, columns, where, order_by=time_column)
-        if not rows:
-            logger.info("⚠️ 无增量数据")
-            return
-
-        # 找到这批数据的最大时间
-        max_time = max(r[time_column] for r in rows)
-        max_time_str = max_time.strftime("%Y-%m-%d %H:%M:%S")
-
-        # 分批导入
-        total_loaded = 0
-        batch_size = self.conf["batch_size"]
-
-        for i in range(0, len(rows), batch_size):
-            batch = rows[i:i + batch_size]
-            label = f"incr_{sr_table}_{datetime.now().strftime('%Y%m%d%H%M%S')}_{i // batch_size + 1}"
-            data = self._rows_to_csv_bytes(batch, columns)
-            result = self._stream_load(sr_table, columns, data, label)
-            total_loaded += result["rows"]
-
-        # 保存位点
-        self._save_state(mysql_table, max_time_str)
-
-        logger.info(f"✅ 增量同步完成: {total_loaded} 行, 位点: {max_time_str}")
-
-
-# ============================================================
-#  CLI 入口
-# ============================================================
-def main():
-    parser = argparse.ArgumentParser(
-        description="MySQL → StarRocks 全量/增量同步工具"
-    )
-    parser.add_argument(
-        "--mode",
-        choices=["full", "incremental"],
-        default="full",
-        help="同步模式",
-    )
-    parser.add_argument("--table", required=True, help="MySQL 源表名")
-    parser.add_argument("--sr-table", help="StarRocks 目标表（默认同表名）")
-    parser.add_argument("--columns", help="列名列表（逗号分隔，默认自动读取）")
-    parser.add_argument("--where", default="1=1", help="全量同步的 WHERE 条件")
-    parser.add_argument("--time-column", default="update_time", help="增量时间字段")
-    parser.add_argument("--batch-size", type=int, help="批次大小")
-    parser.add_argument("--max-workers", type=int, help="并发线程数")
-    parser.add_argument("--no-compress", action="store_true", help="关闭压缩")
-
-    args = parser.parse_args()
-
-    # 覆盖配置
-    if args.batch_size:
-        SYNC_CONF["batch_size"] = args.batch_size
-    if args.max_workers:
-        SYNC_CONF["max_workers"] = args.max_workers
-    if args.no_compress:
-        SYNC_CONF["compress"] = False
-
-    syncer = StarRocksSyncer()
-
-    columns = args.columns.split(",") if args.columns else None
-
-    if args.mode == "full":
-        syncer.full_sync(args.table, args.sr_table, columns, args.where)
-    else:
-        syncer.incremental_sync(args.table, args.sr_table, columns, args.time_column)
-
-
-if __name__ == "__main__":
-    main()
+            print(result)

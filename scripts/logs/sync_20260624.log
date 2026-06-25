@@ -1,0 +1,381 @@
+2026-06-24 10:04:58,152 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'strip_outer_array': 'true', 'label': 'ddd001_0_1782266698150733100', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '127', 'Content-Encoding': 'gzip'}
+2026-06-24 10:04:58,152 [INFO    ] Stream Load [1/3] label=ddd001_0_1782266698150733100
+2026-06-24 10:04:58,371 [INFO    ] 响应状态码: 200
+2026-06-24 10:04:58,371 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:04:58 GMT', 'Content-Length': '719'}
+2026-06-24 10:04:58,371 [ERROR   ] 完整响应: {'TxnId': 14281, 'Label': 'ddd001_0_1782266698150733100', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Fail', 'Message': 'parse error. the value should be array type with strip_outer_array=true, value: {"id": 10001, "order_no": "ORD20250701001", "region": "Huadong",', 'NumberTotalRows': 0, 'NumberLoadedRows': 0, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 127, 'LoadTimeMs': 154, 'BeginTxnTimeMs': 3, 'StreamLoadPlanTimeMs': 14, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 134, 'CommitAndPublishTimeMs': 0, 'ErrorURL': 'http://127.0.0.1:8040/api/_load_error_log?file=error_log_3743182f0f4c0882_f34a83373aa28c85'}
+2026-06-24 10:04:58,375 [ERROR   ] 详细错误内容: Error: Data quality error: parse error. the value should be array type with strip_outer_array=true, value: {"id": 10001, "order_no": "ORD20250701001", "region": "Huadong",. Row: 
+
+2026-06-24 10:04:58,375 [WARNING ] ⚠️ 失败: parse error. the value should be array type with strip_outer_array=true, value: {"id": 10001, "order_no": "ORD20250701001", "region": "Huadong",
+2026-06-24 10:04:58,375 [INFO    ] 🔄 5s 后重试...
+2026-06-24 10:05:03,376 [INFO    ] Stream Load [2/3] label=ddd001_0_1782266698150733100
+2026-06-24 10:05:03,402 [INFO    ] 响应状态码: 200
+2026-06-24 10:05:03,402 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:05:03 GMT', 'Content-Length': '714'}
+2026-06-24 10:05:03,402 [ERROR   ] 完整响应: {'TxnId': 14283, 'Label': 'ddd001_0_1782266698150733100', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Fail', 'Message': 'parse error. the value should be array type with strip_outer_array=true, value: {"id": 10001, "order_no": "ORD20250701001", "region": "Huadong",', 'NumberTotalRows': 0, 'NumberLoadedRows': 0, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 127, 'LoadTimeMs': 5, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 3, 'CommitAndPublishTimeMs': 0, 'ErrorURL': 'http://127.0.0.1:8040/api/_load_error_log?file=error_log_fd4ebd0d5778b796_cfd2984d78cce7b4'}
+2026-06-24 10:05:03,406 [ERROR   ] 详细错误内容: Error: Data quality error: parse error. the value should be array type with strip_outer_array=true, value: {"id": 10001, "order_no": "ORD20250701001", "region": "Huadong",. Row: 
+
+2026-06-24 10:05:03,406 [WARNING ] ⚠️ 失败: parse error. the value should be array type with strip_outer_array=true, value: {"id": 10001, "order_no": "ORD20250701001", "region": "Huadong",
+2026-06-24 10:05:03,406 [INFO    ] 🔄 10s 后重试...
+2026-06-24 10:07:14,251 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_0_1782266834251313700', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '127', 'Content-Encoding': 'gzip'}
+2026-06-24 10:07:14,252 [INFO    ] Stream Load [1/3] label=ddd001_0_1782266834251313700
+2026-06-24 10:07:14,334 [INFO    ] 响应状态码: 200
+2026-06-24 10:07:14,334 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:07:14 GMT', 'Content-Length': '458'}
+2026-06-24 10:07:14,334 [ERROR   ] 完整响应: {'TxnId': 14294, 'Label': 'ddd001_0_1782266834251313700', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 127, 'LoadTimeMs': 48, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 3, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 23, 'CommitAndPublishTimeMs': 19}
+2026-06-24 10:07:14,335 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:07:14,335 [INFO    ] ✅ 成功: 1 行, 48ms
+2026-06-24 10:07:14,337 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_1_1782266834337387600', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '126', 'Content-Encoding': 'gzip'}
+2026-06-24 10:07:14,337 [INFO    ] Stream Load [1/3] label=ddd001_1_1782266834337387600
+2026-06-24 10:07:14,432 [INFO    ] 响应状态码: 200
+2026-06-24 10:07:14,433 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:07:14 GMT', 'Content-Length': '458'}
+2026-06-24 10:07:14,433 [ERROR   ] 完整响应: {'TxnId': 14295, 'Label': 'ddd001_1_1782266834337387600', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 126, 'LoadTimeMs': 87, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 16, 'CommitAndPublishTimeMs': 68}
+2026-06-24 10:07:14,433 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:07:14,433 [INFO    ] ✅ 成功: 1 行, 87ms
+2026-06-24 10:07:14,435 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_2_1782266834435595300', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '127', 'Content-Encoding': 'gzip'}
+2026-06-24 10:07:14,435 [INFO    ] Stream Load [1/3] label=ddd001_2_1782266834435595300
+2026-06-24 10:07:14,527 [INFO    ] 响应状态码: 200
+2026-06-24 10:07:14,527 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:07:14 GMT', 'Content-Length': '458'}
+2026-06-24 10:07:14,527 [ERROR   ] 完整响应: {'TxnId': 14296, 'Label': 'ddd001_2_1782266834435595300', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 127, 'LoadTimeMs': 82, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 3, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 19, 'CommitAndPublishTimeMs': 58}
+2026-06-24 10:07:14,528 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:07:14,528 [INFO    ] ✅ 成功: 1 行, 82ms
+2026-06-24 10:07:14,529 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_3_1782266834529790000', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '128', 'Content-Encoding': 'gzip'}
+2026-06-24 10:07:14,530 [INFO    ] Stream Load [1/3] label=ddd001_3_1782266834529790000
+2026-06-24 10:07:14,632 [INFO    ] 响应状态码: 200
+2026-06-24 10:07:14,632 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:07:14 GMT', 'Content-Length': '458'}
+2026-06-24 10:07:14,632 [ERROR   ] 完整响应: {'TxnId': 14297, 'Label': 'ddd001_3_1782266834529790000', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 128, 'LoadTimeMs': 73, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 17, 'CommitAndPublishTimeMs': 52}
+2026-06-24 10:07:14,632 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:07:14,633 [INFO    ] ✅ 成功: 1 行, 73ms
+2026-06-24 10:07:14,634 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_4_1782266834634413400', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '125', 'Content-Encoding': 'gzip'}
+2026-06-24 10:07:14,634 [INFO    ] Stream Load [1/3] label=ddd001_4_1782266834634413400
+2026-06-24 10:07:14,731 [INFO    ] 响应状态码: 200
+2026-06-24 10:07:14,731 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:07:14 GMT', 'Content-Length': '458'}
+2026-06-24 10:07:14,731 [ERROR   ] 完整响应: {'TxnId': 14298, 'Label': 'ddd001_4_1782266834634413400', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 125, 'LoadTimeMs': 89, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 17, 'CommitAndPublishTimeMs': 70}
+2026-06-24 10:07:14,732 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:07:14,732 [INFO    ] ✅ 成功: 1 行, 89ms
+2026-06-24 10:07:14,735 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_5_1782266834734938500', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '126', 'Content-Encoding': 'gzip'}
+2026-06-24 10:07:14,735 [INFO    ] Stream Load [1/3] label=ddd001_5_1782266834734938500
+2026-06-24 10:07:14,826 [INFO    ] 响应状态码: 200
+2026-06-24 10:07:14,826 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:07:14 GMT', 'Content-Length': '458'}
+2026-06-24 10:07:14,826 [ERROR   ] 完整响应: {'TxnId': 14299, 'Label': 'ddd001_5_1782266834734938500', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 126, 'LoadTimeMs': 66, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 17, 'CommitAndPublishTimeMs': 46}
+2026-06-24 10:07:14,826 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:07:14,826 [INFO    ] ✅ 成功: 1 行, 66ms
+2026-06-24 10:07:14,828 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_6_1782266834827941500', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '128', 'Content-Encoding': 'gzip'}
+2026-06-24 10:07:14,828 [INFO    ] Stream Load [1/3] label=ddd001_6_1782266834827941500
+2026-06-24 10:07:14,930 [INFO    ] 响应状态码: 200
+2026-06-24 10:07:14,930 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:07:14 GMT', 'Content-Length': '458'}
+2026-06-24 10:07:14,930 [ERROR   ] 完整响应: {'TxnId': 14300, 'Label': 'ddd001_6_1782266834827941500', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 128, 'LoadTimeMs': 77, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 17, 'CommitAndPublishTimeMs': 57}
+2026-06-24 10:07:14,930 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:07:14,930 [INFO    ] ✅ 成功: 1 行, 77ms
+2026-06-24 10:07:14,932 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_7_1782266834932429800', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '128', 'Content-Encoding': 'gzip'}
+2026-06-24 10:07:14,932 [INFO    ] Stream Load [1/3] label=ddd001_7_1782266834932429800
+2026-06-24 10:07:15,036 [INFO    ] 响应状态码: 200
+2026-06-24 10:07:15,036 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:07:15 GMT', 'Content-Length': '458'}
+2026-06-24 10:07:15,036 [ERROR   ] 完整响应: {'TxnId': 14301, 'Label': 'ddd001_7_1782266834932429800', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 128, 'LoadTimeMs': 73, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 17, 'CommitAndPublishTimeMs': 52}
+2026-06-24 10:07:15,036 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:07:15,036 [INFO    ] ✅ 成功: 1 行, 73ms
+2026-06-24 10:07:15,038 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_8_1782266835038653400', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '126', 'Content-Encoding': 'gzip'}
+2026-06-24 10:07:15,038 [INFO    ] Stream Load [1/3] label=ddd001_8_1782266835038653400
+2026-06-24 10:07:15,131 [INFO    ] 响应状态码: 200
+2026-06-24 10:07:15,131 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:07:15 GMT', 'Content-Length': '458'}
+2026-06-24 10:07:15,131 [ERROR   ] 完整响应: {'TxnId': 14302, 'Label': 'ddd001_8_1782266835038653400', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 126, 'LoadTimeMs': 84, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 18, 'CommitAndPublishTimeMs': 63}
+2026-06-24 10:07:15,131 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:07:15,131 [INFO    ] ✅ 成功: 1 行, 84ms
+2026-06-24 10:07:15,133 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_9_1782266835133380200', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '126', 'Content-Encoding': 'gzip'}
+2026-06-24 10:07:15,133 [INFO    ] Stream Load [1/3] label=ddd001_9_1782266835133380200
+2026-06-24 10:07:15,229 [INFO    ] 响应状态码: 200
+2026-06-24 10:07:15,229 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:07:15 GMT', 'Content-Length': '458'}
+2026-06-24 10:07:15,229 [ERROR   ] 完整响应: {'TxnId': 14303, 'Label': 'ddd001_9_1782266835133380200', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 126, 'LoadTimeMs': 89, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 17, 'CommitAndPublishTimeMs': 69}
+2026-06-24 10:07:15,229 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:07:15,229 [INFO    ] ✅ 成功: 1 行, 89ms
+2026-06-24 10:07:15,232 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_10_1782266835232234200', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '128', 'Content-Encoding': 'gzip'}
+2026-06-24 10:07:15,232 [INFO    ] Stream Load [1/3] label=ddd001_10_1782266835232234200
+2026-06-24 10:07:15,333 [INFO    ] 响应状态码: 200
+2026-06-24 10:07:15,334 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:07:15 GMT', 'Content-Length': '459'}
+2026-06-24 10:07:15,334 [ERROR   ] 完整响应: {'TxnId': 14304, 'Label': 'ddd001_10_1782266835232234200', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 128, 'LoadTimeMs': 90, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 17, 'CommitAndPublishTimeMs': 69}
+2026-06-24 10:07:15,334 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:07:15,334 [INFO    ] ✅ 成功: 1 行, 90ms
+2026-06-24 10:07:15,335 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_11_1782266835335816900', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '129', 'Content-Encoding': 'gzip'}
+2026-06-24 10:07:15,336 [INFO    ] Stream Load [1/3] label=ddd001_11_1782266835335816900
+2026-06-24 10:07:15,431 [INFO    ] 响应状态码: 200
+2026-06-24 10:07:15,431 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:07:15 GMT', 'Content-Length': '459'}
+2026-06-24 10:07:15,431 [ERROR   ] 完整响应: {'TxnId': 14305, 'Label': 'ddd001_11_1782266835335816900', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 129, 'LoadTimeMs': 66, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 17, 'CommitAndPublishTimeMs': 46}
+2026-06-24 10:07:15,431 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:07:15,431 [INFO    ] ✅ 成功: 1 行, 66ms
+2026-06-24 10:07:15,433 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_12_1782266835433844100', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '128', 'Content-Encoding': 'gzip'}
+2026-06-24 10:07:15,434 [INFO    ] Stream Load [1/3] label=ddd001_12_1782266835433844100
+2026-06-24 10:07:15,537 [INFO    ] 响应状态码: 200
+2026-06-24 10:07:15,537 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:07:15 GMT', 'Content-Length': '459'}
+2026-06-24 10:07:15,537 [ERROR   ] 完整响应: {'TxnId': 14306, 'Label': 'ddd001_12_1782266835433844100', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 128, 'LoadTimeMs': 94, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 17, 'CommitAndPublishTimeMs': 74}
+2026-06-24 10:07:15,537 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:07:15,537 [INFO    ] ✅ 成功: 1 行, 94ms
+2026-06-24 10:07:15,539 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_13_1782266835539582500', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '129', 'Content-Encoding': 'gzip'}
+2026-06-24 10:07:15,539 [INFO    ] Stream Load [1/3] label=ddd001_13_1782266835539582500
+2026-06-24 10:07:15,632 [INFO    ] 响应状态码: 200
+2026-06-24 10:07:15,632 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:07:15 GMT', 'Content-Length': '459'}
+2026-06-24 10:07:15,633 [ERROR   ] 完整响应: {'TxnId': 14307, 'Label': 'ddd001_13_1782266835539582500', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 129, 'LoadTimeMs': 86, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 17, 'CommitAndPublishTimeMs': 67}
+2026-06-24 10:07:15,633 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:07:15,633 [INFO    ] ✅ 成功: 1 行, 86ms
+2026-06-24 10:07:15,634 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_14_1782266835634733200', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '127', 'Content-Encoding': 'gzip'}
+2026-06-24 10:07:15,634 [INFO    ] Stream Load [1/3] label=ddd001_14_1782266835634733200
+2026-06-24 10:07:15,729 [INFO    ] 响应状态码: 200
+2026-06-24 10:07:15,729 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:07:15 GMT', 'Content-Length': '459'}
+2026-06-24 10:07:15,729 [ERROR   ] 完整响应: {'TxnId': 14308, 'Label': 'ddd001_14_1782266835634733200', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 127, 'LoadTimeMs': 67, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 17, 'CommitAndPublishTimeMs': 48}
+2026-06-24 10:07:15,729 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:07:15,729 [INFO    ] ✅ 成功: 1 行, 67ms
+2026-06-24 10:07:15,732 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_15_1782266835732238200', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '128', 'Content-Encoding': 'gzip'}
+2026-06-24 10:07:15,732 [INFO    ] Stream Load [1/3] label=ddd001_15_1782266835732238200
+2026-06-24 10:07:15,834 [INFO    ] 响应状态码: 200
+2026-06-24 10:07:15,834 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:07:15 GMT', 'Content-Length': '459'}
+2026-06-24 10:07:15,834 [ERROR   ] 完整响应: {'TxnId': 14309, 'Label': 'ddd001_15_1782266835732238200', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 128, 'LoadTimeMs': 92, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 17, 'CommitAndPublishTimeMs': 73}
+2026-06-24 10:07:15,834 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:07:15,834 [INFO    ] ✅ 成功: 1 行, 92ms
+2026-06-24 10:07:15,836 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_16_1782266835836036400', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '130', 'Content-Encoding': 'gzip'}
+2026-06-24 10:07:15,836 [INFO    ] Stream Load [1/3] label=ddd001_16_1782266835836036400
+2026-06-24 10:07:15,930 [INFO    ] 响应状态码: 200
+2026-06-24 10:07:15,930 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:07:15 GMT', 'Content-Length': '459'}
+2026-06-24 10:07:15,930 [ERROR   ] 完整响应: {'TxnId': 14310, 'Label': 'ddd001_16_1782266835836036400', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 130, 'LoadTimeMs': 87, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 16, 'CommitAndPublishTimeMs': 67}
+2026-06-24 10:07:15,931 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:07:15,931 [INFO    ] ✅ 成功: 1 行, 87ms
+2026-06-24 10:07:15,932 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_17_1782266835932399400', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '128', 'Content-Encoding': 'gzip'}
+2026-06-24 10:07:15,932 [INFO    ] Stream Load [1/3] label=ddd001_17_1782266835932399400
+2026-06-24 10:07:16,039 [INFO    ] 响应状态码: 200
+2026-06-24 10:07:16,039 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:07:16 GMT', 'Content-Length': '459'}
+2026-06-24 10:07:16,039 [ERROR   ] 完整响应: {'TxnId': 14311, 'Label': 'ddd001_17_1782266835932399400', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 128, 'LoadTimeMs': 98, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 16, 'CommitAndPublishTimeMs': 78}
+2026-06-24 10:07:16,039 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:07:16,039 [INFO    ] ✅ 成功: 1 行, 98ms
+2026-06-24 10:07:16,041 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_18_1782266836041587000', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '129', 'Content-Encoding': 'gzip'}
+2026-06-24 10:07:16,041 [INFO    ] Stream Load [1/3] label=ddd001_18_1782266836041587000
+2026-06-24 10:07:16,133 [INFO    ] 响应状态码: 200
+2026-06-24 10:07:16,133 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:07:16 GMT', 'Content-Length': '459'}
+2026-06-24 10:07:16,134 [ERROR   ] 完整响应: {'TxnId': 14312, 'Label': 'ddd001_18_1782266836041587000', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 129, 'LoadTimeMs': 84, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 17, 'CommitAndPublishTimeMs': 64}
+2026-06-24 10:07:16,134 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:07:16,134 [INFO    ] ✅ 成功: 1 行, 84ms
+2026-06-24 10:07:16,135 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_19_1782266836135665700', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '128', 'Content-Encoding': 'gzip'}
+2026-06-24 10:07:16,135 [INFO    ] Stream Load [1/3] label=ddd001_19_1782266836135665700
+2026-06-24 10:07:16,228 [INFO    ] 响应状态码: 200
+2026-06-24 10:07:16,228 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:07:16 GMT', 'Content-Length': '459'}
+2026-06-24 10:07:16,228 [ERROR   ] 完整响应: {'TxnId': 14313, 'Label': 'ddd001_19_1782266836135665700', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 128, 'LoadTimeMs': 70, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 17, 'CommitAndPublishTimeMs': 50}
+2026-06-24 10:07:16,229 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:07:16,229 [INFO    ] ✅ 成功: 1 行, 70ms
+2026-06-24 10:07:16,231 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_20_1782266836231687300', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '130', 'Content-Encoding': 'gzip'}
+2026-06-24 10:07:16,232 [INFO    ] Stream Load [1/3] label=ddd001_20_1782266836231687300
+2026-06-24 10:07:16,333 [INFO    ] 响应状态码: 200
+2026-06-24 10:07:16,333 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:07:16 GMT', 'Content-Length': '459'}
+2026-06-24 10:07:16,333 [ERROR   ] 完整响应: {'TxnId': 14314, 'Label': 'ddd001_20_1782266836231687300', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 130, 'LoadTimeMs': 93, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 17, 'CommitAndPublishTimeMs': 73}
+2026-06-24 10:07:16,333 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:07:16,333 [INFO    ] ✅ 成功: 1 行, 93ms
+2026-06-24 10:07:16,335 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_21_1782266836335210400', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '131', 'Content-Encoding': 'gzip'}
+2026-06-24 10:07:16,335 [INFO    ] Stream Load [1/3] label=ddd001_21_1782266836335210400
+2026-06-24 10:07:16,428 [INFO    ] 响应状态码: 200
+2026-06-24 10:07:16,428 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:07:16 GMT', 'Content-Length': '459'}
+2026-06-24 10:07:16,429 [ERROR   ] 完整响应: {'TxnId': 14315, 'Label': 'ddd001_21_1782266836335210400', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 131, 'LoadTimeMs': 84, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 17, 'CommitAndPublishTimeMs': 64}
+2026-06-24 10:07:16,429 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:07:16,429 [INFO    ] ✅ 成功: 1 行, 84ms
+2026-06-24 10:28:31,711 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_0_1782268111711115900', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '127', 'Content-Encoding': 'gzip'}
+2026-06-24 10:28:31,711 [INFO    ] Stream Load [1/3] label=ddd001_0_1782268111711115900
+2026-06-24 10:28:31,812 [INFO    ] 响应状态码: 200
+2026-06-24 10:28:31,812 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:28:31 GMT', 'Content-Length': '458'}
+2026-06-24 10:28:31,812 [ERROR   ] 完整响应: {'TxnId': 14403, 'Label': 'ddd001_0_1782268111711115900', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 127, 'LoadTimeMs': 51, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 5, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 19, 'CommitAndPublishTimeMs': 23}
+2026-06-24 10:28:31,812 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:28:31,812 [INFO    ] ✅ 成功: 1 行, 51ms
+2026-06-24 10:28:31,814 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_1_1782268111814380900', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '126', 'Content-Encoding': 'gzip'}
+2026-06-24 10:28:31,814 [INFO    ] Stream Load [1/3] label=ddd001_1_1782268111814380900
+2026-06-24 10:28:31,907 [INFO    ] 响应状态码: 200
+2026-06-24 10:28:31,907 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:28:31 GMT', 'Content-Length': '458'}
+2026-06-24 10:28:31,907 [ERROR   ] 完整响应: {'TxnId': 14404, 'Label': 'ddd001_1_1782268111814380900', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 126, 'LoadTimeMs': 86, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 2, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 17, 'CommitAndPublishTimeMs': 64}
+2026-06-24 10:28:31,907 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:28:31,907 [INFO    ] ✅ 成功: 1 行, 86ms
+2026-06-24 10:28:31,909 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_2_1782268111909627500', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '127', 'Content-Encoding': 'gzip'}
+2026-06-24 10:28:31,909 [INFO    ] Stream Load [1/3] label=ddd001_2_1782268111909627500
+2026-06-24 10:28:32,012 [INFO    ] 响应状态码: 200
+2026-06-24 10:28:32,012 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:28:32 GMT', 'Content-Length': '458'}
+2026-06-24 10:28:32,012 [ERROR   ] 完整响应: {'TxnId': 14405, 'Label': 'ddd001_2_1782268111909627500', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 127, 'LoadTimeMs': 94, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 17, 'CommitAndPublishTimeMs': 73}
+2026-06-24 10:28:32,012 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:28:32,012 [INFO    ] ✅ 成功: 1 行, 94ms
+2026-06-24 10:28:32,014 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_3_1782268112014173600', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '128', 'Content-Encoding': 'gzip'}
+2026-06-24 10:28:32,014 [INFO    ] Stream Load [1/3] label=ddd001_3_1782268112014173600
+2026-06-24 10:28:32,106 [INFO    ] 响应状态码: 200
+2026-06-24 10:28:32,106 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:28:32 GMT', 'Content-Length': '458'}
+2026-06-24 10:28:32,106 [ERROR   ] 完整响应: {'TxnId': 14406, 'Label': 'ddd001_3_1782268112014173600', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 128, 'LoadTimeMs': 64, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 3, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 17, 'CommitAndPublishTimeMs': 42}
+2026-06-24 10:28:32,106 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:28:32,106 [INFO    ] ✅ 成功: 1 行, 64ms
+2026-06-24 10:28:32,108 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_4_1782268112107916600', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '125', 'Content-Encoding': 'gzip'}
+2026-06-24 10:28:32,108 [INFO    ] Stream Load [1/3] label=ddd001_4_1782268112107916600
+2026-06-24 10:28:32,213 [INFO    ] 响应状态码: 200
+2026-06-24 10:28:32,213 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:28:32 GMT', 'Content-Length': '458'}
+2026-06-24 10:28:32,213 [ERROR   ] 完整响应: {'TxnId': 14407, 'Label': 'ddd001_4_1782268112107916600', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 125, 'LoadTimeMs': 98, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 17, 'CommitAndPublishTimeMs': 78}
+2026-06-24 10:28:32,213 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:28:32,213 [INFO    ] ✅ 成功: 1 行, 98ms
+2026-06-24 10:28:32,216 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_5_1782268112216411000', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '126', 'Content-Encoding': 'gzip'}
+2026-06-24 10:28:32,216 [INFO    ] Stream Load [1/3] label=ddd001_5_1782268112216411000
+2026-06-24 10:28:32,308 [INFO    ] 响应状态码: 200
+2026-06-24 10:28:32,308 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:28:32 GMT', 'Content-Length': '458'}
+2026-06-24 10:28:32,308 [ERROR   ] 完整响应: {'TxnId': 14408, 'Label': 'ddd001_5_1782268112216411000', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 126, 'LoadTimeMs': 59, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 17, 'CommitAndPublishTimeMs': 39}
+2026-06-24 10:28:32,308 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:28:32,308 [INFO    ] ✅ 成功: 1 行, 59ms
+2026-06-24 10:28:32,311 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_6_1782268112311005700', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '128', 'Content-Encoding': 'gzip'}
+2026-06-24 10:28:32,311 [INFO    ] Stream Load [1/3] label=ddd001_6_1782268112311005700
+2026-06-24 10:28:32,414 [INFO    ] 响应状态码: 200
+2026-06-24 10:28:32,414 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:28:32 GMT', 'Content-Length': '458'}
+2026-06-24 10:28:32,414 [ERROR   ] 完整响应: {'TxnId': 14409, 'Label': 'ddd001_6_1782268112311005700', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 128, 'LoadTimeMs': 75, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 2, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 17, 'CommitAndPublishTimeMs': 54}
+2026-06-24 10:28:32,414 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:28:32,414 [INFO    ] ✅ 成功: 1 行, 75ms
+2026-06-24 10:28:32,417 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_7_1782268112417726800', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '128', 'Content-Encoding': 'gzip'}
+2026-06-24 10:28:32,418 [INFO    ] Stream Load [1/3] label=ddd001_7_1782268112417726800
+2026-06-24 10:28:32,508 [INFO    ] 响应状态码: 200
+2026-06-24 10:28:32,509 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:28:32 GMT', 'Content-Length': '458'}
+2026-06-24 10:28:32,509 [ERROR   ] 完整响应: {'TxnId': 14410, 'Label': 'ddd001_7_1782268112417726800', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 128, 'LoadTimeMs': 59, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 16, 'CommitAndPublishTimeMs': 40}
+2026-06-24 10:28:32,509 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:28:32,509 [INFO    ] ✅ 成功: 1 行, 59ms
+2026-06-24 10:28:32,510 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_8_1782268112510652000', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '126', 'Content-Encoding': 'gzip'}
+2026-06-24 10:28:32,510 [INFO    ] Stream Load [1/3] label=ddd001_8_1782268112510652000
+2026-06-24 10:28:32,613 [INFO    ] 响应状态码: 200
+2026-06-24 10:28:32,613 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:28:32 GMT', 'Content-Length': '458'}
+2026-06-24 10:28:32,614 [ERROR   ] 完整响应: {'TxnId': 14411, 'Label': 'ddd001_8_1782268112510652000', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 126, 'LoadTimeMs': 97, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 17, 'CommitAndPublishTimeMs': 78}
+2026-06-24 10:28:32,614 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:28:32,614 [INFO    ] ✅ 成功: 1 行, 97ms
+2026-06-24 10:28:32,615 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_9_1782268112615631300', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '126', 'Content-Encoding': 'gzip'}
+2026-06-24 10:28:32,615 [INFO    ] Stream Load [1/3] label=ddd001_9_1782268112615631300
+2026-06-24 10:28:32,709 [INFO    ] 响应状态码: 200
+2026-06-24 10:28:32,709 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:28:32 GMT', 'Content-Length': '458'}
+2026-06-24 10:28:32,709 [ERROR   ] 完整响应: {'TxnId': 14412, 'Label': 'ddd001_9_1782268112615631300', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 126, 'LoadTimeMs': 87, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 16, 'CommitAndPublishTimeMs': 69}
+2026-06-24 10:28:32,709 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:28:32,709 [INFO    ] ✅ 成功: 1 行, 87ms
+2026-06-24 10:28:32,712 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_10_1782268112711871700', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '128', 'Content-Encoding': 'gzip'}
+2026-06-24 10:28:32,712 [INFO    ] Stream Load [1/3] label=ddd001_10_1782268112711871700
+2026-06-24 10:28:32,815 [INFO    ] 响应状态码: 200
+2026-06-24 10:28:32,815 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:28:32 GMT', 'Content-Length': '459'}
+2026-06-24 10:28:32,816 [ERROR   ] 完整响应: {'TxnId': 14413, 'Label': 'ddd001_10_1782268112711871700', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 128, 'LoadTimeMs': 97, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 16, 'CommitAndPublishTimeMs': 78}
+2026-06-24 10:28:32,816 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:28:32,816 [INFO    ] ✅ 成功: 1 行, 97ms
+2026-06-24 10:28:32,818 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_11_1782268112818211600', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '129', 'Content-Encoding': 'gzip'}
+2026-06-24 10:28:32,818 [INFO    ] Stream Load [1/3] label=ddd001_11_1782268112818211600
+2026-06-24 10:28:32,911 [INFO    ] 响应状态码: 200
+2026-06-24 10:28:32,911 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:28:32 GMT', 'Content-Length': '459'}
+2026-06-24 10:28:32,911 [ERROR   ] 完整响应: {'TxnId': 14414, 'Label': 'ddd001_11_1782268112818211600', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 129, 'LoadTimeMs': 85, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 2, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 17, 'CommitAndPublishTimeMs': 65}
+2026-06-24 10:28:32,912 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:28:32,912 [INFO    ] ✅ 成功: 1 行, 85ms
+2026-06-24 10:28:32,914 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_12_1782268112913985300', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '128', 'Content-Encoding': 'gzip'}
+2026-06-24 10:28:32,914 [INFO    ] Stream Load [1/3] label=ddd001_12_1782268112913985300
+2026-06-24 10:28:33,016 [INFO    ] 响应状态码: 200
+2026-06-24 10:28:33,016 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:28:33 GMT', 'Content-Length': '459'}
+2026-06-24 10:28:33,016 [ERROR   ] 完整响应: {'TxnId': 14415, 'Label': 'ddd001_12_1782268112913985300', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 128, 'LoadTimeMs': 71, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 11, 'CommitAndPublishTimeMs': 57}
+2026-06-24 10:28:33,016 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:28:33,016 [INFO    ] ✅ 成功: 1 行, 71ms
+2026-06-24 10:28:33,019 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_13_1782268113019005900', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '129', 'Content-Encoding': 'gzip'}
+2026-06-24 10:28:33,019 [INFO    ] Stream Load [1/3] label=ddd001_13_1782268113019005900
+2026-06-24 10:28:33,111 [INFO    ] 响应状态码: 200
+2026-06-24 10:28:33,111 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:28:33 GMT', 'Content-Length': '459'}
+2026-06-24 10:28:33,111 [ERROR   ] 完整响应: {'TxnId': 14416, 'Label': 'ddd001_13_1782268113019005900', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 129, 'LoadTimeMs': 83, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 2, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 18, 'CommitAndPublishTimeMs': 61}
+2026-06-24 10:28:33,111 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:28:33,111 [INFO    ] ✅ 成功: 1 行, 83ms
+2026-06-24 10:28:33,113 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_14_1782268113112950900', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '127', 'Content-Encoding': 'gzip'}
+2026-06-24 10:28:33,113 [INFO    ] Stream Load [1/3] label=ddd001_14_1782268113112950900
+2026-06-24 10:28:33,208 [INFO    ] 响应状态码: 200
+2026-06-24 10:28:33,208 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:28:33 GMT', 'Content-Length': '459'}
+2026-06-24 10:28:33,208 [ERROR   ] 完整响应: {'TxnId': 14417, 'Label': 'ddd001_14_1782268113112950900', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 127, 'LoadTimeMs': 89, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 2, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 17, 'CommitAndPublishTimeMs': 68}
+2026-06-24 10:28:33,208 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:28:33,208 [INFO    ] ✅ 成功: 1 行, 89ms
+2026-06-24 10:28:33,211 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_15_1782268113211314400', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '128', 'Content-Encoding': 'gzip'}
+2026-06-24 10:28:33,211 [INFO    ] Stream Load [1/3] label=ddd001_15_1782268113211314400
+2026-06-24 10:28:33,315 [INFO    ] 响应状态码: 200
+2026-06-24 10:28:33,315 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:28:33 GMT', 'Content-Length': '459'}
+2026-06-24 10:28:33,315 [ERROR   ] 完整响应: {'TxnId': 14418, 'Label': 'ddd001_15_1782268113211314400', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 128, 'LoadTimeMs': 97, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 17, 'CommitAndPublishTimeMs': 78}
+2026-06-24 10:28:33,315 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:28:33,315 [INFO    ] ✅ 成功: 1 行, 97ms
+2026-06-24 10:28:33,317 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_16_1782268113317434200', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '130', 'Content-Encoding': 'gzip'}
+2026-06-24 10:28:33,317 [INFO    ] Stream Load [1/3] label=ddd001_16_1782268113317434200
+2026-06-24 10:28:33,410 [INFO    ] 响应状态码: 200
+2026-06-24 10:28:33,410 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:28:33 GMT', 'Content-Length': '459'}
+2026-06-24 10:28:33,410 [ERROR   ] 完整响应: {'TxnId': 14419, 'Label': 'ddd001_16_1782268113317434200', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 130, 'LoadTimeMs': 85, 'BeginTxnTimeMs': 2, 'StreamLoadPlanTimeMs': 6, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 18, 'CommitAndPublishTimeMs': 58}
+2026-06-24 10:28:33,411 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:28:33,411 [INFO    ] ✅ 成功: 1 行, 85ms
+2026-06-24 10:28:33,413 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_17_1782268113413062500', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '128', 'Content-Encoding': 'gzip'}
+2026-06-24 10:28:33,413 [INFO    ] Stream Load [1/3] label=ddd001_17_1782268113413062500
+2026-06-24 10:28:33,515 [INFO    ] 响应状态码: 200
+2026-06-24 10:28:33,516 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:28:33 GMT', 'Content-Length': '459'}
+2026-06-24 10:28:33,516 [ERROR   ] 完整响应: {'TxnId': 14420, 'Label': 'ddd001_17_1782268113413062500', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 128, 'LoadTimeMs': 96, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 16, 'CommitAndPublishTimeMs': 77}
+2026-06-24 10:28:33,516 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:28:33,516 [INFO    ] ✅ 成功: 1 行, 96ms
+2026-06-24 10:28:33,518 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_18_1782268113517905500', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '129', 'Content-Encoding': 'gzip'}
+2026-06-24 10:28:33,518 [INFO    ] Stream Load [1/3] label=ddd001_18_1782268113517905500
+2026-06-24 10:28:33,614 [INFO    ] 响应状态码: 200
+2026-06-24 10:28:33,614 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:28:33 GMT', 'Content-Length': '459'}
+2026-06-24 10:28:33,614 [ERROR   ] 完整响应: {'TxnId': 14421, 'Label': 'ddd001_18_1782268113517905500', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 129, 'LoadTimeMs': 89, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 18, 'CommitAndPublishTimeMs': 69}
+2026-06-24 10:28:33,615 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:28:33,615 [INFO    ] ✅ 成功: 1 行, 89ms
+2026-06-24 10:28:33,616 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_19_1782268113616628800', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '128', 'Content-Encoding': 'gzip'}
+2026-06-24 10:28:33,616 [INFO    ] Stream Load [1/3] label=ddd001_19_1782268113616628800
+2026-06-24 10:28:33,711 [INFO    ] 响应状态码: 200
+2026-06-24 10:28:33,711 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:28:33 GMT', 'Content-Length': '459'}
+2026-06-24 10:28:33,711 [ERROR   ] 完整响应: {'TxnId': 14422, 'Label': 'ddd001_19_1782268113616628800', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 128, 'LoadTimeMs': 88, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 17, 'CommitAndPublishTimeMs': 68}
+2026-06-24 10:28:33,712 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:28:33,712 [INFO    ] ✅ 成功: 1 行, 88ms
+2026-06-24 10:28:33,713 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_20_1782268113713556300', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '130', 'Content-Encoding': 'gzip'}
+2026-06-24 10:28:33,713 [INFO    ] Stream Load [1/3] label=ddd001_20_1782268113713556300
+2026-06-24 10:28:33,818 [INFO    ] 响应状态码: 200
+2026-06-24 10:28:33,818 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:28:33 GMT', 'Content-Length': '459'}
+2026-06-24 10:28:33,818 [ERROR   ] 完整响应: {'TxnId': 14423, 'Label': 'ddd001_20_1782268113713556300', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 130, 'LoadTimeMs': 77, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 17, 'CommitAndPublishTimeMs': 58}
+2026-06-24 10:28:33,818 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:28:33,818 [INFO    ] ✅ 成功: 1 行, 77ms
+2026-06-24 10:28:33,821 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_21_1782268113821468100', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '131', 'Content-Encoding': 'gzip'}
+2026-06-24 10:28:33,821 [INFO    ] Stream Load [1/3] label=ddd001_21_1782268113821468100
+2026-06-24 10:28:33,912 [INFO    ] 响应状态码: 200
+2026-06-24 10:28:33,913 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:28:33 GMT', 'Content-Length': '459'}
+2026-06-24 10:28:33,913 [ERROR   ] 完整响应: {'TxnId': 14424, 'Label': 'ddd001_21_1782268113821468100', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 131, 'LoadTimeMs': 81, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 2, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 17, 'CommitAndPublishTimeMs': 60}
+2026-06-24 10:28:33,913 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:28:33,913 [INFO    ] ✅ 成功: 1 行, 81ms
+2026-06-24 10:30:04,027 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_0_1782268204027020900', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '179', 'Content-Encoding': 'gzip'}
+2026-06-24 10:30:04,027 [INFO    ] Stream Load [1/3] label=ddd001_0_1782268204027020900
+2026-06-24 10:30:04,094 [INFO    ] 响应状态码: 200
+2026-06-24 10:30:04,095 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:30:04 GMT', 'Content-Length': '458'}
+2026-06-24 10:30:04,095 [ERROR   ] 完整响应: {'TxnId': 14432, 'Label': 'ddd001_0_1782268204027020900', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 3, 'NumberLoadedRows': 3, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 179, 'LoadTimeMs': 39, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 2, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 18, 'CommitAndPublishTimeMs': 17}
+2026-06-24 10:30:04,095 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:30:04,095 [INFO    ] ✅ 成功: 3 行, 39ms
+2026-06-24 10:30:04,096 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_1_1782268204096740500', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '183', 'Content-Encoding': 'gzip'}
+2026-06-24 10:30:04,096 [INFO    ] Stream Load [1/3] label=ddd001_1_1782268204096740500
+2026-06-24 10:30:04,191 [INFO    ] 响应状态码: 200
+2026-06-24 10:30:04,191 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:30:04 GMT', 'Content-Length': '458'}
+2026-06-24 10:30:04,191 [ERROR   ] 完整响应: {'TxnId': 14433, 'Label': 'ddd001_1_1782268204096740500', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 3, 'NumberLoadedRows': 3, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 183, 'LoadTimeMs': 88, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 0, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 16, 'CommitAndPublishTimeMs': 70}
+2026-06-24 10:30:04,191 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:30:04,191 [INFO    ] ✅ 成功: 3 行, 88ms
+2026-06-24 10:30:04,193 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_2_1782268204193515900', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '181', 'Content-Encoding': 'gzip'}
+2026-06-24 10:30:04,193 [INFO    ] Stream Load [1/3] label=ddd001_2_1782268204193515900
+2026-06-24 10:30:04,296 [INFO    ] 响应状态码: 200
+2026-06-24 10:30:04,296 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:30:04 GMT', 'Content-Length': '458'}
+2026-06-24 10:30:04,296 [ERROR   ] 完整响应: {'TxnId': 14434, 'Label': 'ddd001_2_1782268204193515900', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 3, 'NumberLoadedRows': 3, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 181, 'LoadTimeMs': 95, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 17, 'CommitAndPublishTimeMs': 75}
+2026-06-24 10:30:04,296 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:30:04,296 [INFO    ] ✅ 成功: 3 行, 95ms
+2026-06-24 10:30:04,298 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_3_1782268204297998200', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '170', 'Content-Encoding': 'gzip'}
+2026-06-24 10:30:04,298 [INFO    ] Stream Load [1/3] label=ddd001_3_1782268204297998200
+2026-06-24 10:30:04,392 [INFO    ] 响应状态码: 200
+2026-06-24 10:30:04,392 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:30:04 GMT', 'Content-Length': '458'}
+2026-06-24 10:30:04,392 [ERROR   ] 完整响应: {'TxnId': 14435, 'Label': 'ddd001_3_1782268204297998200', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 3, 'NumberLoadedRows': 3, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 170, 'LoadTimeMs': 78, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 16, 'CommitAndPublishTimeMs': 59}
+2026-06-24 10:30:04,392 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:30:04,392 [INFO    ] ✅ 成功: 3 行, 78ms
+2026-06-24 10:30:04,394 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_4_1782268204394554600', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '187', 'Content-Encoding': 'gzip'}
+2026-06-24 10:30:04,394 [INFO    ] Stream Load [1/3] label=ddd001_4_1782268204394554600
+2026-06-24 10:30:04,487 [INFO    ] 响应状态码: 200
+2026-06-24 10:30:04,487 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:30:04 GMT', 'Content-Length': '458'}
+2026-06-24 10:30:04,487 [ERROR   ] 完整响应: {'TxnId': 14436, 'Label': 'ddd001_4_1782268204394554600', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 3, 'NumberLoadedRows': 3, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 187, 'LoadTimeMs': 60, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 17, 'CommitAndPublishTimeMs': 40}
+2026-06-24 10:30:04,487 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:30:04,487 [INFO    ] ✅ 成功: 3 行, 60ms
+2026-06-24 10:30:04,490 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_5_1782268204490041900', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '193', 'Content-Encoding': 'gzip'}
+2026-06-24 10:30:04,490 [INFO    ] Stream Load [1/3] label=ddd001_5_1782268204490041900
+2026-06-24 10:30:04,592 [INFO    ] 响应状态码: 200
+2026-06-24 10:30:04,592 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:30:04 GMT', 'Content-Length': '458'}
+2026-06-24 10:30:04,592 [ERROR   ] 完整响应: {'TxnId': 14437, 'Label': 'ddd001_5_1782268204490041900', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 3, 'NumberLoadedRows': 3, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 193, 'LoadTimeMs': 94, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 16, 'CommitAndPublishTimeMs': 74}
+2026-06-24 10:30:04,592 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:30:04,592 [INFO    ] ✅ 成功: 3 行, 94ms
+2026-06-24 10:30:04,594 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_6_1782268204594111400', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '186', 'Content-Encoding': 'gzip'}
+2026-06-24 10:30:04,594 [INFO    ] Stream Load [1/3] label=ddd001_6_1782268204594111400
+2026-06-24 10:30:04,697 [INFO    ] 响应状态码: 200
+2026-06-24 10:30:04,697 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:30:04 GMT', 'Content-Length': '458'}
+2026-06-24 10:30:04,697 [ERROR   ] 完整响应: {'TxnId': 14438, 'Label': 'ddd001_6_1782268204594111400', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 3, 'NumberLoadedRows': 3, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 186, 'LoadTimeMs': 70, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 16, 'CommitAndPublishTimeMs': 51}
+2026-06-24 10:30:04,697 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:30:04,697 [INFO    ] ✅ 成功: 3 行, 70ms
+2026-06-24 10:30:04,699 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_7_1782268204699321800', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '131', 'Content-Encoding': 'gzip'}
+2026-06-24 10:30:04,699 [INFO    ] Stream Load [1/3] label=ddd001_7_1782268204699321800
+2026-06-24 10:30:04,795 [INFO    ] 响应状态码: 200
+2026-06-24 10:30:04,796 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Wed, 24 Jun 2026 02:30:04 GMT', 'Content-Length': '458'}
+2026-06-24 10:30:04,796 [ERROR   ] 完整响应: {'TxnId': 14439, 'Label': 'ddd001_7_1782268204699321800', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1, 'NumberLoadedRows': 1, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 131, 'LoadTimeMs': 78, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 17, 'CommitAndPublishTimeMs': 58}
+2026-06-24 10:30:04,796 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-24 10:30:04,796 [INFO    ] ✅ 成功: 1 行, 78ms

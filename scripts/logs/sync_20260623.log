@@ -1,0 +1,279 @@
+2026-06-23 18:02:45,531 [INFO    ] Stream Load [1/3] label=dddd00001
+2026-06-23 18:02:45,647 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 18:02:45,648 [INFO    ] 🔄 5s 后重试...
+2026-06-23 18:02:50,648 [INFO    ] Stream Load [2/3] label=dddd00001
+2026-06-23 18:02:50,699 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 18:02:50,699 [INFO    ] 🔄 10s 后重试...
+2026-06-23 18:03:00,699 [INFO    ] Stream Load [3/3] label=dddd00001
+2026-06-23 18:03:00,727 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 18:03:00,729 [INFO    ] Stream Load [1/3] label=dddd00001
+2026-06-23 18:03:00,756 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 18:03:00,757 [INFO    ] 🔄 5s 后重试...
+2026-06-23 18:03:05,757 [INFO    ] Stream Load [2/3] label=dddd00001
+2026-06-23 18:03:05,789 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 18:03:05,789 [INFO    ] 🔄 10s 后重试...
+2026-06-23 18:03:15,790 [INFO    ] Stream Load [3/3] label=dddd00001
+2026-06-23 18:03:15,841 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 18:03:15,843 [INFO    ] Stream Load [1/3] label=dddd00001
+2026-06-23 18:03:15,866 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 18:03:15,866 [INFO    ] 🔄 5s 后重试...
+2026-06-23 18:03:20,866 [INFO    ] Stream Load [2/3] label=dddd00001
+2026-06-23 18:03:20,895 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 18:03:20,895 [INFO    ] 🔄 10s 后重试...
+2026-06-23 18:03:30,895 [INFO    ] Stream Load [3/3] label=dddd00001
+2026-06-23 18:03:30,921 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 18:03:30,922 [INFO    ] Stream Load [1/3] label=dddd00001
+2026-06-23 18:03:30,947 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 18:03:30,947 [INFO    ] 🔄 5s 后重试...
+2026-06-23 18:03:35,948 [INFO    ] Stream Load [2/3] label=dddd00001
+2026-06-23 18:03:35,979 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 18:03:35,979 [INFO    ] 🔄 10s 后重试...
+2026-06-23 18:12:02,714 [INFO    ] Stream Load [1/3] label=dddd1782209522
+2026-06-23 18:12:02,750 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 18:12:02,750 [INFO    ] 🔄 5s 后重试...
+2026-06-23 18:12:07,751 [INFO    ] Stream Load [2/3] label=dddd1782209522
+2026-06-23 18:12:07,777 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 18:12:07,777 [INFO    ] 🔄 10s 后重试...
+2026-06-23 18:12:17,777 [INFO    ] Stream Load [3/3] label=dddd1782209522
+2026-06-23 18:12:17,809 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 18:12:17,811 [INFO    ] Stream Load [1/3] label=dddd1782209537
+2026-06-23 18:12:17,835 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 18:12:17,835 [INFO    ] 🔄 5s 后重试...
+2026-06-23 18:12:22,835 [INFO    ] Stream Load [2/3] label=dddd1782209537
+2026-06-23 18:12:22,861 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 18:12:22,861 [INFO    ] 🔄 10s 后重试...
+2026-06-23 18:13:57,805 [INFO    ] Stream Load [1/3] label=dddd1782209637
+2026-06-23 18:13:57,848 [WARNING ] ⚠️ 失败: fail to execute commit task: No rows were imported from upstream. Possible causes: 1) all rows were filtered by load conditions, 2) all rows failed data quality/validation checks, or 3) upstream has no data. If this is acceptable, set `ADMIN SET FRONTEND CONFIG ('empty_load_as_error' = 'false')` to ignore empty loads
+2026-06-23 18:13:57,848 [INFO    ] 🔄 5s 后重试...
+2026-06-23 18:14:02,848 [INFO    ] Stream Load [2/3] label=dddd1782209637
+2026-06-23 18:14:02,880 [WARNING ] ⚠️ 失败: fail to execute commit task: No rows were imported from upstream. Possible causes: 1) all rows were filtered by load conditions, 2) all rows failed data quality/validation checks, or 3) upstream has no data. If this is acceptable, set `ADMIN SET FRONTEND CONFIG ('empty_load_as_error' = 'false')` to ignore empty loads
+2026-06-23 18:14:02,880 [INFO    ] 🔄 10s 后重试...
+2026-06-23 18:38:18,004 [INFO    ] Stream Load [1/3] label=ddd0011782211098
+2026-06-23 18:38:18,004 [ERROR   ] ❌ 异常: Invalid leading whitespace, reserved character(s), or return character(s) in header value: '\n'
+2026-06-23 18:38:18,004 [INFO    ] 🔄 5s 后重试...
+2026-06-23 18:38:23,005 [INFO    ] Stream Load [2/3] label=ddd0011782211098
+2026-06-23 18:38:23,006 [ERROR   ] ❌ 异常: Invalid leading whitespace, reserved character(s), or return character(s) in header value: '\n'
+2026-06-23 18:38:23,006 [INFO    ] 🔄 10s 后重试...
+2026-06-23 18:38:33,006 [INFO    ] Stream Load [3/3] label=ddd0011782211098
+2026-06-23 18:38:33,007 [ERROR   ] ❌ 异常: Invalid leading whitespace, reserved character(s), or return character(s) in header value: '\n'
+2026-06-23 18:38:33,009 [INFO    ] Stream Load [1/3] label=ddd0011782211113
+2026-06-23 18:38:33,010 [ERROR   ] ❌ 异常: Invalid leading whitespace, reserved character(s), or return character(s) in header value: '\n'
+2026-06-23 18:38:33,010 [INFO    ] 🔄 5s 后重试...
+2026-06-23 18:38:38,010 [INFO    ] Stream Load [2/3] label=ddd0011782211113
+2026-06-23 18:38:38,011 [ERROR   ] ❌ 异常: Invalid leading whitespace, reserved character(s), or return character(s) in header value: '\n'
+2026-06-23 18:38:38,011 [INFO    ] 🔄 10s 后重试...
+2026-06-23 18:38:48,011 [INFO    ] Stream Load [3/3] label=ddd0011782211113
+2026-06-23 18:38:48,011 [ERROR   ] ❌ 异常: Invalid leading whitespace, reserved character(s), or return character(s) in header value: '\n'
+2026-06-23 18:38:48,014 [INFO    ] Stream Load [1/3] label=ddd0011782211128
+2026-06-23 18:38:48,014 [ERROR   ] ❌ 异常: Invalid leading whitespace, reserved character(s), or return character(s) in header value: '\n'
+2026-06-23 18:38:48,014 [INFO    ] 🔄 5s 后重试...
+2026-06-23 18:38:53,015 [INFO    ] Stream Load [2/3] label=ddd0011782211128
+2026-06-23 18:38:53,015 [ERROR   ] ❌ 异常: Invalid leading whitespace, reserved character(s), or return character(s) in header value: '\n'
+2026-06-23 18:38:53,015 [INFO    ] 🔄 10s 后重试...
+2026-06-23 18:39:03,016 [INFO    ] Stream Load [3/3] label=ddd0011782211128
+2026-06-23 18:39:03,016 [ERROR   ] ❌ 异常: Invalid leading whitespace, reserved character(s), or return character(s) in header value: '\n'
+2026-06-23 18:39:03,019 [INFO    ] Stream Load [1/3] label=ddd0011782211143
+2026-06-23 18:39:03,019 [ERROR   ] ❌ 异常: Invalid leading whitespace, reserved character(s), or return character(s) in header value: '\n'
+2026-06-23 18:39:03,019 [INFO    ] 🔄 5s 后重试...
+2026-06-23 18:39:08,019 [INFO    ] Stream Load [2/3] label=ddd0011782211143
+2026-06-23 18:39:08,020 [ERROR   ] ❌ 异常: Invalid leading whitespace, reserved character(s), or return character(s) in header value: '\n'
+2026-06-23 18:39:08,020 [INFO    ] 🔄 10s 后重试...
+2026-06-23 18:39:18,020 [INFO    ] Stream Load [3/3] label=ddd0011782211143
+2026-06-23 18:39:18,021 [ERROR   ] ❌ 异常: Invalid leading whitespace, reserved character(s), or return character(s) in header value: '\n'
+2026-06-23 18:39:18,024 [INFO    ] Stream Load [1/3] label=ddd0011782211158
+2026-06-23 18:39:18,024 [ERROR   ] ❌ 异常: Invalid leading whitespace, reserved character(s), or return character(s) in header value: '\n'
+2026-06-23 18:39:18,024 [INFO    ] 🔄 5s 后重试...
+2026-06-23 18:39:23,025 [INFO    ] Stream Load [2/3] label=ddd0011782211158
+2026-06-23 18:39:23,025 [ERROR   ] ❌ 异常: Invalid leading whitespace, reserved character(s), or return character(s) in header value: '\n'
+2026-06-23 18:39:23,025 [INFO    ] 🔄 10s 后重试...
+2026-06-23 18:39:33,026 [INFO    ] Stream Load [3/3] label=ddd0011782211158
+2026-06-23 18:39:33,026 [ERROR   ] ❌ 异常: Invalid leading whitespace, reserved character(s), or return character(s) in header value: '\n'
+2026-06-23 18:39:33,029 [INFO    ] Stream Load [1/3] label=ddd0011782211173
+2026-06-23 18:39:33,029 [ERROR   ] ❌ 异常: Invalid leading whitespace, reserved character(s), or return character(s) in header value: '\n'
+2026-06-23 18:39:33,029 [INFO    ] 🔄 5s 后重试...
+2026-06-23 18:39:38,029 [INFO    ] Stream Load [2/3] label=ddd0011782211173
+2026-06-23 18:39:38,030 [ERROR   ] ❌ 异常: Invalid leading whitespace, reserved character(s), or return character(s) in header value: '\n'
+2026-06-23 18:39:38,030 [INFO    ] 🔄 10s 后重试...
+2026-06-23 19:37:15,882 [INFO    ] Stream Load [1/3] label=ddd0011782214635
+2026-06-23 19:37:15,883 [ERROR   ] ❌ 异常: Invalid leading whitespace, reserved character(s), or return character(s) in header value: '\n'
+2026-06-23 19:37:15,883 [INFO    ] 🔄 5s 后重试...
+2026-06-23 19:37:20,884 [INFO    ] Stream Load [2/3] label=ddd0011782214635
+2026-06-23 19:37:20,884 [ERROR   ] ❌ 异常: Invalid leading whitespace, reserved character(s), or return character(s) in header value: '\n'
+2026-06-23 19:37:20,884 [INFO    ] 🔄 10s 后重试...
+2026-06-23 19:38:37,912 [INFO    ] Stream Load [1/3] label=ddd0011782214717
+2026-06-23 19:38:37,977 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 19:38:37,977 [INFO    ] 🔄 5s 后重试...
+2026-06-23 19:38:42,978 [INFO    ] Stream Load [2/3] label=ddd0011782214717
+2026-06-23 19:38:43,011 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 19:38:43,011 [INFO    ] 🔄 10s 后重试...
+2026-06-23 19:45:05,549 [INFO    ] Stream Load [1/3] label=ddd0011782215105549468600
+2026-06-23 19:45:05,608 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 19:45:05,608 [INFO    ] 🔄 5s 后重试...
+2026-06-23 19:47:56,317 [INFO    ] Stream Load [1/3] label=ddd0011782215276317220100
+2026-06-23 19:47:56,318 [ERROR   ] ❌ 异常: Header part (['id', 'order_no', 'region', 'gmv', 'order_date', 'create_time']) from ('columns', ['id', 'order_no', 'region', 'gmv', 'order_date', 'create_time']) must be of type str or bytes, not <class 'list'>
+2026-06-23 19:47:56,318 [INFO    ] 🔄 5s 后重试...
+2026-06-23 19:48:01,318 [INFO    ] Stream Load [2/3] label=ddd0011782215276317220100
+2026-06-23 19:48:01,319 [ERROR   ] ❌ 异常: Header part (['id', 'order_no', 'region', 'gmv', 'order_date', 'create_time']) from ('columns', ['id', 'order_no', 'region', 'gmv', 'order_date', 'create_time']) must be of type str or bytes, not <class 'list'>
+2026-06-23 19:48:01,319 [INFO    ] 🔄 10s 后重试...
+2026-06-23 19:50:10,185 [INFO    ] Stream Load [1/3] label=ddd0011782215410185394200
+2026-06-23 19:50:10,246 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 19:50:10,246 [INFO    ] 🔄 5s 后重试...
+2026-06-23 19:50:15,247 [INFO    ] Stream Load [2/3] label=ddd0011782215410185394200
+2026-06-23 19:50:15,279 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 19:50:15,279 [INFO    ] 🔄 10s 后重试...
+2026-06-23 20:24:22,354 [INFO    ] Stream Load [1/3] label=ddd0011782217462354229400
+2026-06-23 20:24:22,411 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 20:24:22,412 [INFO    ] 🔄 5s 后重试...
+2026-06-23 20:24:27,412 [INFO    ] Stream Load [2/3] label=ddd0011782217462354229400
+2026-06-23 20:24:27,441 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 20:24:27,441 [INFO    ] 🔄 10s 后重试...
+2026-06-23 20:27:59,153 [INFO    ] Stream Load [1/3] label=ddd0011782217679153943100
+2026-06-23 20:27:59,186 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 20:27:59,186 [INFO    ] 🔄 5s 后重试...
+2026-06-23 20:41:13,447 [INFO    ] Stream Load [1/3] label=ddd001_0_1782218473446961600
+2026-06-23 20:41:13,529 [INFO    ] ✅ 成功: 1 行, 50ms
+2026-06-23 20:41:13,531 [INFO    ] Stream Load [1/3] label=ddd001_1_1782218473531089100
+2026-06-23 20:41:13,624 [INFO    ] ✅ 成功: 1 行, 73ms
+2026-06-23 20:41:13,626 [INFO    ] Stream Load [1/3] label=ddd001_2_1782218473626801600
+2026-06-23 20:41:13,730 [INFO    ] ✅ 成功: 1 行, 93ms
+2026-06-23 20:41:13,731 [INFO    ] Stream Load [1/3] label=ddd001_3_1782218473731397100
+2026-06-23 20:41:13,827 [INFO    ] ✅ 成功: 1 行, 87ms
+2026-06-23 20:41:13,829 [INFO    ] Stream Load [1/3] label=ddd001_4_1782218473829853800
+2026-06-23 20:41:13,923 [INFO    ] ✅ 成功: 1 行, 84ms
+2026-06-23 20:41:13,925 [INFO    ] Stream Load [1/3] label=ddd001_5_1782218473925477400
+2026-06-23 20:41:14,028 [INFO    ] ✅ 成功: 1 行, 74ms
+2026-06-23 20:41:14,030 [INFO    ] Stream Load [1/3] label=ddd001_6_1782218474030028200
+2026-06-23 20:41:14,126 [INFO    ] ✅ 成功: 1 行, 79ms
+2026-06-23 20:41:14,128 [INFO    ] Stream Load [1/3] label=ddd001_7_1782218474127988500
+2026-06-23 20:41:14,224 [INFO    ] ✅ 成功: 1 行, 89ms
+2026-06-23 20:41:14,226 [INFO    ] Stream Load [1/3] label=ddd001_8_1782218474226477800
+2026-06-23 20:41:14,332 [INFO    ] ✅ 成功: 1 行, 98ms
+2026-06-23 20:41:14,335 [INFO    ] Stream Load [1/3] label=ddd001_9_1782218474335369500
+2026-06-23 20:41:14,428 [INFO    ] ✅ 成功: 1 行, 67ms
+2026-06-23 20:41:14,430 [INFO    ] Stream Load [1/3] label=ddd001_10_1782218474430252400
+2026-06-23 20:41:14,524 [INFO    ] ✅ 成功: 1 行, 87ms
+2026-06-23 20:41:14,527 [INFO    ] Stream Load [1/3] label=ddd001_11_1782218474527006300
+2026-06-23 20:41:14,631 [INFO    ] ✅ 成功: 1 行, 97ms
+2026-06-23 20:41:14,632 [INFO    ] Stream Load [1/3] label=ddd001_12_1782218474632667700
+2026-06-23 20:41:14,727 [INFO    ] ✅ 成功: 1 行, 86ms
+2026-06-23 20:41:14,729 [INFO    ] Stream Load [1/3] label=ddd001_13_1782218474729332700
+2026-06-23 20:41:14,832 [INFO    ] ✅ 成功: 1 行, 95ms
+2026-06-23 20:41:14,834 [INFO    ] Stream Load [1/3] label=ddd001_14_1782218474834240900
+2026-06-23 20:41:14,927 [INFO    ] ✅ 成功: 1 行, 83ms
+2026-06-23 20:41:14,930 [INFO    ] Stream Load [1/3] label=ddd001_15_1782218474930333200
+2026-06-23 20:41:15,032 [INFO    ] ✅ 成功: 1 行, 93ms
+2026-06-23 20:41:15,033 [INFO    ] Stream Load [1/3] label=ddd001_16_1782218475033538400
+2026-06-23 20:41:15,129 [INFO    ] ✅ 成功: 1 行, 88ms
+2026-06-23 20:41:15,131 [INFO    ] Stream Load [1/3] label=ddd001_17_1782218475131583000
+2026-06-23 20:41:15,225 [INFO    ] ✅ 成功: 1 行, 86ms
+2026-06-23 20:41:15,226 [INFO    ] Stream Load [1/3] label=ddd001_18_1782218475226558200
+2026-06-23 20:41:15,330 [INFO    ] ✅ 成功: 1 行, 72ms
+2026-06-23 20:41:15,331 [INFO    ] Stream Load [1/3] label=ddd001_19_1782218475331853400
+2026-06-23 20:41:15,425 [INFO    ] ✅ 成功: 1 行, 74ms
+2026-06-23 20:41:15,427 [INFO    ] Stream Load [1/3] label=ddd001_20_1782218475427512600
+2026-06-23 20:41:15,532 [INFO    ] ✅ 成功: 1 行, 98ms
+2026-06-23 20:41:15,533 [INFO    ] Stream Load [1/3] label=ddd001_21_1782218475533666100
+2026-06-23 20:41:15,629 [INFO    ] ✅ 成功: 1 行, 87ms
+2026-06-23 20:45:56,950 [INFO    ] Stream Load [1/3] label=ddd001_0_1782218756950675000
+2026-06-23 20:45:57,011 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 20:45:57,012 [INFO    ] 🔄 5s 后重试...
+2026-06-23 20:46:02,012 [INFO    ] Stream Load [2/3] label=ddd001_0_1782218756950675000
+2026-06-23 20:46:02,064 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 20:46:02,064 [INFO    ] 🔄 10s 后重试...
+2026-06-23 20:46:10,015 [INFO    ] Stream Load [1/3] label=ddd001_0_1782218770015703900
+2026-06-23 20:46:10,117 [INFO    ] ✅ 成功: 1 行, 45ms
+2026-06-23 20:46:10,119 [INFO    ] Stream Load [1/3] label=ddd001_1_1782218770119292800
+2026-06-23 20:46:10,213 [INFO    ] ✅ 成功: 1 行, 86ms
+2026-06-23 20:46:10,215 [INFO    ] Stream Load [1/3] label=ddd001_2_1782218770215828200
+2026-06-23 20:46:10,317 [INFO    ] ✅ 成功: 1 行, 72ms
+2026-06-23 20:46:10,320 [INFO    ] Stream Load [1/3] label=ddd001_3_1782218770320097900
+2026-06-23 20:46:10,413 [INFO    ] ✅ 成功: 1 行, 86ms
+2026-06-23 20:46:10,415 [INFO    ] Stream Load [1/3] label=ddd001_4_1782218770415445600
+2026-06-23 20:46:10,517 [INFO    ] ✅ 成功: 1 行, 95ms
+2026-06-23 20:46:10,519 [INFO    ] Stream Load [1/3] label=ddd001_5_1782218770519819500
+2026-06-23 20:46:10,622 [INFO    ] ✅ 成功: 1 行, 96ms
+2026-06-23 20:46:10,624 [INFO    ] Stream Load [1/3] label=ddd001_6_1782218770624272100
+2026-06-23 20:46:10,712 [INFO    ] ✅ 成功: 1 行, 65ms
+2026-06-23 20:46:10,714 [INFO    ] Stream Load [1/3] label=ddd001_7_1782218770714076800
+2026-06-23 20:46:10,820 [INFO    ] ✅ 成功: 1 行, 81ms
+2026-06-23 20:46:10,824 [INFO    ] Stream Load [1/3] label=ddd001_8_1782218770823852600
+2026-06-23 20:46:10,916 [INFO    ] ✅ 成功: 1 行, 82ms
+2026-06-23 20:46:10,917 [INFO    ] Stream Load [1/3] label=ddd001_9_1782218770917768400
+2026-06-23 20:46:11,022 [INFO    ] ✅ 成功: 1 行, 98ms
+2026-06-23 20:46:11,024 [INFO    ] Stream Load [1/3] label=ddd001_10_1782218771024567000
+2026-06-23 20:46:11,120 [INFO    ] ✅ 成功: 1 行, 88ms
+2026-06-23 20:46:11,122 [INFO    ] Stream Load [1/3] label=ddd001_11_1782218771122302600
+2026-06-23 20:46:11,214 [INFO    ] ✅ 成功: 1 行, 81ms
+2026-06-23 20:46:11,216 [INFO    ] Stream Load [1/3] label=ddd001_12_1782218771216494300
+2026-06-23 20:46:11,321 [INFO    ] ✅ 成功: 1 行, 97ms
+2026-06-23 20:46:11,323 [INFO    ] Stream Load [1/3] label=ddd001_13_1782218771323289500
+2026-06-23 20:46:11,418 [INFO    ] ✅ 成功: 1 行, 70ms
+2026-06-23 20:46:11,420 [INFO    ] Stream Load [1/3] label=ddd001_14_1782218771420574200
+2026-06-23 20:46:11,522 [INFO    ] ✅ 成功: 1 行, 92ms
+2026-06-23 20:46:11,523 [INFO    ] Stream Load [1/3] label=ddd001_15_1782218771523834300
+2026-06-23 20:46:11,620 [INFO    ] ✅ 成功: 1 行, 88ms
+2026-06-23 20:46:11,624 [INFO    ] Stream Load [1/3] label=ddd001_16_1782218771624035800
+2026-06-23 20:46:11,714 [INFO    ] ✅ 成功: 1 行, 82ms
+2026-06-23 20:46:11,717 [INFO    ] Stream Load [1/3] label=ddd001_17_1782218771717056400
+2026-06-23 20:46:11,822 [INFO    ] ✅ 成功: 1 行, 98ms
+2026-06-23 20:46:11,825 [INFO    ] Stream Load [1/3] label=ddd001_18_1782218771824950800
+2026-06-23 20:46:11,918 [INFO    ] ✅ 成功: 1 行, 85ms
+2026-06-23 20:46:11,921 [INFO    ] Stream Load [1/3] label=ddd001_19_1782218771921046600
+2026-06-23 20:46:12,023 [INFO    ] ✅ 成功: 1 行, 94ms
+2026-06-23 20:46:12,025 [INFO    ] Stream Load [1/3] label=ddd001_20_1782218772025403800
+2026-06-23 20:46:12,118 [INFO    ] ✅ 成功: 1 行, 85ms
+2026-06-23 20:46:12,122 [INFO    ] Stream Load [1/3] label=ddd001_21_1782218772122425200
+2026-06-23 20:46:12,224 [INFO    ] ✅ 成功: 1 行, 90ms
+2026-06-23 20:58:14,196 [INFO    ] Stream Load [1/3] label=ddd001_0_1782219494196469900
+2026-06-23 20:58:14,236 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 20:58:14,237 [INFO    ] 🔄 5s 后重试...
+2026-06-23 20:58:19,237 [INFO    ] Stream Load [2/3] label=ddd001_0_1782219494196469900
+2026-06-23 20:58:19,264 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 20:58:19,264 [INFO    ] 🔄 10s 后重试...
+2026-06-23 21:04:48,771 [INFO    ] Stream Load [1/3] label=ddd001_0_1782219888771363100
+2026-06-23 21:04:48,820 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 21:04:48,820 [INFO    ] 🔄 5s 后重试...
+2026-06-23 21:24:25,318 [INFO    ] Stream Load [1/3] label=ddd001_0_1782221065318109700
+2026-06-23 21:24:25,349 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 21:24:25,349 [INFO    ] 🔄 5s 后重试...
+2026-06-23 21:24:30,349 [INFO    ] Stream Load [2/3] label=ddd001_0_1782221065318109700
+2026-06-23 21:24:30,381 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 21:24:30,381 [INFO    ] 🔄 10s 后重试...
+2026-06-23 21:26:50,441 [INFO    ] Stream Load [1/3] label=ddd001_0_1782221210440924000
+2026-06-23 21:26:50,478 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 21:26:50,478 [INFO    ] 🔄 5s 后重试...
+2026-06-23 21:29:21,123 [INFO    ] Stream Load [1/3] label=ddd001_0_1782221361123685300
+2026-06-23 21:29:21,157 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 21:29:21,157 [INFO    ] 🔄 5s 后重试...
+2026-06-23 21:29:26,157 [INFO    ] Stream Load [2/3] label=ddd001_0_1782221361123685300
+2026-06-23 21:29:26,201 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 21:29:26,201 [INFO    ] 🔄 10s 后重试...
+2026-06-23 21:31:21,928 [INFO    ] Stream Load [1/3] label=ddd001_0_1782221481928619000
+2026-06-23 21:31:21,969 [ERROR   ] 完整响应: {'TxnId': 13555, 'Label': 'ddd001_0_1782221481928619000', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Fail', 'Message': 'too many filtered rows', 'NumberTotalRows': 1, 'NumberLoadedRows': 0, 'NumberFilteredRows': 1, 'NumberUnselectedRows': 0, 'LoadBytes': 72, 'LoadTimeMs': 20, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 3, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 15, 'CommitAndPublishTimeMs': 0, 'ErrorURL': 'http://127.0.0.1:8040/api/_load_error_log?file=error_log_8d4409cdaed0ae73_974a7d8307778188'}
+2026-06-23 21:31:21,969 [ERROR   ] 详细错误日志: http://127.0.0.1:8040/api/_load_error_log?file=error_log_8d4409cdaed0ae73_974a7d8307778188
+2026-06-23 21:31:21,969 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 21:31:21,969 [INFO    ] 🔄 5s 后重试...
+2026-06-23 23:37:08,904 [INFO    ] Stream Load [1/3] label=ddd001_0_1782229028903885700
+2026-06-23 23:37:08,957 [ERROR   ] 完整响应: {'TxnId': 14058, 'Label': 'ddd001_0_1782229028903885700', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Fail', 'Message': 'too many filtered rows', 'NumberTotalRows': 1, 'NumberLoadedRows': 0, 'NumberFilteredRows': 1, 'NumberUnselectedRows': 0, 'LoadBytes': 72, 'LoadTimeMs': 16, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 2, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 12, 'CommitAndPublishTimeMs': 0, 'ErrorURL': 'http://127.0.0.1:8040/api/_load_error_log?file=error_log_e4237d6c6f6a248_5f7aaed78b52a8a'}
+2026-06-23 23:37:08,958 [ERROR   ] 详细错误日志: http://127.0.0.1:8040/api/_load_error_log?file=error_log_e4237d6c6f6a248_5f7aaed78b52a8a
+2026-06-23 23:37:08,961 [ERROR   ] 详细错误内容: Error: Target column count: 6 doesn't match source value column count: 1. Column separator: ',', Row delimiter: '\n'. Row:  $:j34000择r12025070q=JS蝮襲M伈z: I]s]S$倎駌 #i竄F   
+
+2026-06-23 23:37:08,961 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 23:37:08,961 [INFO    ] 🔄 5s 后重试...
+2026-06-23 23:40:13,903 [INFO    ] Stream Load [1/3] label=ddd001_0_1782229213903301800
+2026-06-23 23:40:13,938 [ERROR   ] 完整响应: {'TxnId': 14072, 'Label': 'ddd001_0_1782229213903301800', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Fail', 'Message': 'too many filtered rows', 'NumberTotalRows': 1, 'NumberLoadedRows': 0, 'NumberFilteredRows': 1, 'NumberUnselectedRows': 0, 'LoadBytes': 72, 'LoadTimeMs': 16, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 12, 'CommitAndPublishTimeMs': 0, 'ErrorURL': 'http://127.0.0.1:8040/api/_load_error_log?file=error_log_f8478c3b2012d867_3f9c025ed3f92a89'}
+2026-06-23 23:40:13,938 [ERROR   ] 详细错误日志: http://127.0.0.1:8040/api/_load_error_log?file=error_log_f8478c3b2012d867_3f9c025ed3f92a89
+2026-06-23 23:40:13,942 [ERROR   ] 详细错误内容: Error: Target column count: 6 doesn't match source value column count: 1. Column separator: ',', Row delimiter: '\n'. Row:  莰:j34000择r12025070q=JS蝮襲M伈z: I]s]S$倎駌 #i竄F   
+
+2026-06-23 23:40:13,943 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 23:40:13,943 [INFO    ] 🔄 5s 后重试...
+2026-06-23 23:49:33,356 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'csv', 'column_separator': ',', 'skip_header': '0', 'columns': 'id,order_no,region,gmv,order_date,create_time', 'label': 'ddd001_0_1782229773355934600', 'max_filter_ratio': '0.1', 'Content-Type': 'application/octet-stream', 'Content-Length': '72', 'Content-Encoding': 'gzip'}
+2026-06-23 23:49:33,356 [INFO    ] Stream Load [1/3] label=ddd001_0_1782229773355934600
+2026-06-23 23:49:33,390 [INFO    ] 响应状态码: 200
+2026-06-23 23:49:33,390 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Tue, 23 Jun 2026 15:49:33 GMT', 'Content-Length': '583'}
+2026-06-23 23:49:33,390 [ERROR   ] 完整响应: {'TxnId': 14111, 'Label': 'ddd001_0_1782229773355934600', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Fail', 'Message': 'too many filtered rows', 'NumberTotalRows': 1, 'NumberLoadedRows': 0, 'NumberFilteredRows': 1, 'NumberUnselectedRows': 0, 'LoadBytes': 72, 'LoadTimeMs': 16, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 2, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 12, 'CommitAndPublishTimeMs': 0, 'ErrorURL': 'http://127.0.0.1:8040/api/_load_error_log?file=error_log_e543e2ca79dfd349_40b67b1c74b7cb97'}
+2026-06-23 23:49:33,390 [ERROR   ] 详细错误日志: http://127.0.0.1:8040/api/_load_error_log?file=error_log_e543e2ca79dfd349_40b67b1c74b7cb97
+2026-06-23 23:49:33,394 [ERROR   ] 详细错误内容: Error: Target column count: 6 doesn't match source value column count: 1. Column separator: ',', Row delimiter: '\n'. Row:  :j34000择r12025070q=JS蝮襲M伈z: I]s]S$倎駌 #i竄F   
+
+2026-06-23 23:49:33,395 [WARNING ] ⚠️ 失败: too many filtered rows
+2026-06-23 23:49:33,395 [INFO    ] 🔄 5s 后重试...
