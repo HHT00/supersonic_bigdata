@@ -1,0 +1,345 @@
+2026-06-27 15:40:18,446 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_0_1782546018445869272', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '314', 'Content-Encoding': 'gzip'}
+2026-06-27 15:40:18,447 [INFO    ] Stream Load [1/3] label=ddd001_0_1782546018445869272
+2026-06-27 15:40:18,449 [ERROR   ] ❌ 异常: HTTPConnectionPool(host='127.0.0.1', port=8030): Max retries exceeded with url: /api/demo/sales_order/_stream_load (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8030): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-06-27 15:40:18,449 [INFO    ] 🔄 5s 后重试...
+2026-06-27 15:40:23,455 [INFO    ] Stream Load [2/3] label=ddd001_0_1782546018445869272
+2026-06-27 15:40:23,456 [ERROR   ] ❌ 异常: HTTPConnectionPool(host='127.0.0.1', port=8030): Max retries exceeded with url: /api/demo/sales_order/_stream_load (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8030): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-06-27 15:40:23,457 [INFO    ] 🔄 10s 后重试...
+2026-06-27 15:40:33,465 [INFO    ] Stream Load [3/3] label=ddd001_0_1782546018445869272
+2026-06-27 15:40:33,468 [ERROR   ] ❌ 异常: HTTPConnectionPool(host='127.0.0.1', port=8030): Max retries exceeded with url: /api/demo/sales_order/_stream_load (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8030): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-06-27 15:40:33,471 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_1_1782546033471044163', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '321', 'Content-Encoding': 'gzip'}
+2026-06-27 15:40:33,471 [INFO    ] Stream Load [1/3] label=ddd001_1_1782546033471044163
+2026-06-27 15:40:33,473 [ERROR   ] ❌ 异常: HTTPConnectionPool(host='127.0.0.1', port=8030): Max retries exceeded with url: /api/demo/sales_order/_stream_load (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8030): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-06-27 15:40:33,473 [INFO    ] 🔄 5s 后重试...
+2026-06-27 15:40:38,476 [INFO    ] Stream Load [2/3] label=ddd001_1_1782546033471044163
+2026-06-27 15:40:38,479 [ERROR   ] ❌ 异常: HTTPConnectionPool(host='127.0.0.1', port=8030): Max retries exceeded with url: /api/demo/sales_order/_stream_load (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8030): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-06-27 15:40:38,480 [INFO    ] 🔄 10s 后重试...
+2026-06-27 15:40:48,484 [INFO    ] Stream Load [3/3] label=ddd001_1_1782546033471044163
+2026-06-27 15:40:48,486 [ERROR   ] ❌ 异常: HTTPConnectionPool(host='127.0.0.1', port=8030): Max retries exceeded with url: /api/demo/sales_order/_stream_load (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8030): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-06-27 15:40:48,488 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_2_1782546048488121636', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '161', 'Content-Encoding': 'gzip'}
+2026-06-27 15:40:48,488 [INFO    ] Stream Load [1/3] label=ddd001_2_1782546048488121636
+2026-06-27 15:40:48,489 [ERROR   ] ❌ 异常: HTTPConnectionPool(host='127.0.0.1', port=8030): Max retries exceeded with url: /api/demo/sales_order/_stream_load (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8030): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-06-27 15:40:48,489 [INFO    ] 🔄 5s 后重试...
+2026-06-27 15:40:53,495 [INFO    ] Stream Load [2/3] label=ddd001_2_1782546048488121636
+2026-06-27 15:40:53,497 [ERROR   ] ❌ 异常: HTTPConnectionPool(host='127.0.0.1', port=8030): Max retries exceeded with url: /api/demo/sales_order/_stream_load (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8030): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-06-27 15:40:53,497 [INFO    ] 🔄 10s 后重试...
+2026-06-27 15:41:03,501 [INFO    ] Stream Load [3/3] label=ddd001_2_1782546048488121636
+2026-06-27 15:41:03,503 [ERROR   ] ❌ 异常: HTTPConnectionPool(host='127.0.0.1', port=8030): Max retries exceeded with url: /api/demo/sales_order/_stream_load (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8030): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-06-27 15:44:40,832 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_0_1782546280832080660', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '314', 'Content-Encoding': 'gzip'}
+2026-06-27 15:44:40,833 [INFO    ] Stream Load [1/3] label=ddd001_0_1782546280832080660
+2026-06-27 15:44:40,868 [ERROR   ] ❌ 异常: HTTPConnectionPool(host='127.0.0.1', port=8040): Max retries exceeded with url: /api/demo/sales_order/_stream_load (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8040): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-06-27 15:44:40,868 [INFO    ] 🔄 5s 后重试...
+2026-06-27 15:44:45,869 [INFO    ] Stream Load [2/3] label=ddd001_0_1782546280832080660
+2026-06-27 15:44:45,877 [ERROR   ] ❌ 异常: HTTPConnectionPool(host='127.0.0.1', port=8040): Max retries exceeded with url: /api/demo/sales_order/_stream_load (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8040): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-06-27 15:44:45,877 [INFO    ] 🔄 10s 后重试...
+2026-06-27 15:44:55,888 [INFO    ] Stream Load [3/3] label=ddd001_0_1782546280832080660
+2026-06-27 15:44:55,896 [ERROR   ] ❌ 异常: HTTPConnectionPool(host='127.0.0.1', port=8040): Max retries exceeded with url: /api/demo/sales_order/_stream_load (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8040): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-06-27 15:44:55,898 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_1_1782546295898412796', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '321', 'Content-Encoding': 'gzip'}
+2026-06-27 15:44:55,899 [INFO    ] Stream Load [1/3] label=ddd001_1_1782546295898412796
+2026-06-27 15:44:55,904 [ERROR   ] ❌ 异常: HTTPConnectionPool(host='127.0.0.1', port=8040): Max retries exceeded with url: /api/demo/sales_order/_stream_load (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8040): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-06-27 15:44:55,905 [INFO    ] 🔄 5s 后重试...
+2026-06-27 15:45:00,908 [INFO    ] Stream Load [2/3] label=ddd001_1_1782546295898412796
+2026-06-27 15:45:00,916 [ERROR   ] ❌ 异常: HTTPConnectionPool(host='127.0.0.1', port=8040): Max retries exceeded with url: /api/demo/sales_order/_stream_load (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8040): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-06-27 15:45:00,916 [INFO    ] 🔄 10s 后重试...
+2026-06-27 15:45:10,927 [INFO    ] Stream Load [3/3] label=ddd001_1_1782546295898412796
+2026-06-27 15:45:10,935 [ERROR   ] ❌ 异常: HTTPConnectionPool(host='127.0.0.1', port=8040): Max retries exceeded with url: /api/demo/sales_order/_stream_load (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8040): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-06-27 15:45:10,936 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_2_1782546310936665380', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '161', 'Content-Encoding': 'gzip'}
+2026-06-27 15:45:10,937 [INFO    ] Stream Load [1/3] label=ddd001_2_1782546310936665380
+2026-06-27 15:45:10,944 [ERROR   ] ❌ 异常: HTTPConnectionPool(host='127.0.0.1', port=8040): Max retries exceeded with url: /api/demo/sales_order/_stream_load (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8040): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-06-27 15:45:10,944 [INFO    ] 🔄 5s 后重试...
+2026-06-27 15:45:15,950 [INFO    ] Stream Load [2/3] label=ddd001_2_1782546310936665380
+2026-06-27 15:45:15,956 [ERROR   ] ❌ 异常: HTTPConnectionPool(host='127.0.0.1', port=8040): Max retries exceeded with url: /api/demo/sales_order/_stream_load (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8040): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-06-27 15:45:15,956 [INFO    ] 🔄 10s 后重试...
+2026-06-27 15:45:25,963 [INFO    ] Stream Load [3/3] label=ddd001_2_1782546310936665380
+2026-06-27 15:45:25,970 [ERROR   ] ❌ 异常: HTTPConnectionPool(host='127.0.0.1', port=8040): Max retries exceeded with url: /api/demo/sales_order/_stream_load (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8040): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-06-27 15:51:30,794 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_0_1782546690792594500', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '314', 'Content-Encoding': 'gzip'}
+2026-06-27 15:51:30,794 [INFO    ] Stream Load [1/3] label=ddd001_0_1782546690792594500
+2026-06-27 15:51:31,015 [INFO    ] 响应状态码: 200
+2026-06-27 15:51:31,015 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Sat, 27 Jun 2026 07:51:31 GMT', 'Content-Length': '463'}
+2026-06-27 15:51:31,015 [ERROR   ] 完整响应: {'TxnId': 35146, 'Label': 'ddd001_0_1782546690792594500', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 10, 'NumberLoadedRows': 10, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 314, 'LoadTimeMs': 186, 'BeginTxnTimeMs': 38, 'StreamLoadPlanTimeMs': 60, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 35, 'CommitAndPublishTimeMs': 49}
+2026-06-27 15:51:31,016 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-27 15:51:31,016 [INFO    ] ✅ 成功: 10 行, 186ms
+2026-06-27 15:51:31,018 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_1_1782546691018368300', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '321', 'Content-Encoding': 'gzip'}
+2026-06-27 15:51:31,018 [INFO    ] Stream Load [1/3] label=ddd001_1_1782546691018368300
+2026-06-27 15:51:31,111 [INFO    ] 响应状态码: 200
+2026-06-27 15:51:31,111 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Sat, 27 Jun 2026 07:51:31 GMT', 'Content-Length': '460'}
+2026-06-27 15:51:31,111 [ERROR   ] 完整响应: {'TxnId': 35147, 'Label': 'ddd001_1_1782546691018368300', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 10, 'NumberLoadedRows': 10, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 321, 'LoadTimeMs': 84, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 22, 'CommitAndPublishTimeMs': 58}
+2026-06-27 15:51:31,111 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-27 15:51:31,111 [INFO    ] ✅ 成功: 10 行, 84ms
+2026-06-27 15:51:31,114 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_2_1782546691113991200', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '161', 'Content-Encoding': 'gzip'}
+2026-06-27 15:51:31,114 [INFO    ] Stream Load [1/3] label=ddd001_2_1782546691113991200
+2026-06-27 15:51:31,216 [INFO    ] 响应状态码: 200
+2026-06-27 15:51:31,216 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Sat, 27 Jun 2026 07:51:31 GMT', 'Content-Length': '458'}
+2026-06-27 15:51:31,216 [ERROR   ] 完整响应: {'TxnId': 35148, 'Label': 'ddd001_2_1782546691113991200', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 2, 'NumberLoadedRows': 2, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 161, 'LoadTimeMs': 94, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 1, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 17, 'CommitAndPublishTimeMs': 73}
+2026-06-27 15:51:31,216 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-27 15:51:31,216 [INFO    ] ✅ 成功: 2 行, 94ms
+2026-06-27 16:02:12,294 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_0_1782547332293861772', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '314', 'Content-Encoding': 'gzip'}
+2026-06-27 16:02:12,295 [INFO    ] Stream Load [1/3] label=ddd001_0_1782547332293861772
+2026-06-27 16:02:12,304 [ERROR   ] ❌ 异常: HTTPConnectionPool(host='127.0.0.1', port=8040): Max retries exceeded with url: /api/demo/sales_order/_stream_load (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8040): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-06-27 16:02:12,304 [INFO    ] 🔄 5s 后重试...
+2026-06-27 16:02:17,308 [INFO    ] Stream Load [2/3] label=ddd001_0_1782547332293861772
+2026-06-27 16:02:17,315 [ERROR   ] ❌ 异常: HTTPConnectionPool(host='127.0.0.1', port=8040): Max retries exceeded with url: /api/demo/sales_order/_stream_load (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8040): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-06-27 16:02:17,316 [INFO    ] 🔄 10s 后重试...
+2026-06-27 16:02:27,323 [INFO    ] Stream Load [3/3] label=ddd001_0_1782547332293861772
+2026-06-27 16:02:27,330 [ERROR   ] ❌ 异常: HTTPConnectionPool(host='127.0.0.1', port=8040): Max retries exceeded with url: /api/demo/sales_order/_stream_load (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8040): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-06-27 16:02:27,331 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_1_1782547347331525663', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '321', 'Content-Encoding': 'gzip'}
+2026-06-27 16:02:27,332 [INFO    ] Stream Load [1/3] label=ddd001_1_1782547347331525663
+2026-06-27 16:02:27,339 [ERROR   ] ❌ 异常: HTTPConnectionPool(host='127.0.0.1', port=8040): Max retries exceeded with url: /api/demo/sales_order/_stream_load (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8040): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-06-27 16:02:27,340 [INFO    ] 🔄 5s 后重试...
+2026-06-27 16:02:32,344 [INFO    ] Stream Load [2/3] label=ddd001_1_1782547347331525663
+2026-06-27 16:02:32,352 [ERROR   ] ❌ 异常: HTTPConnectionPool(host='127.0.0.1', port=8040): Max retries exceeded with url: /api/demo/sales_order/_stream_load (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8040): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-06-27 16:02:32,353 [INFO    ] 🔄 10s 后重试...
+2026-06-27 16:02:42,360 [INFO    ] Stream Load [3/3] label=ddd001_1_1782547347331525663
+2026-06-27 16:02:42,367 [ERROR   ] ❌ 异常: HTTPConnectionPool(host='127.0.0.1', port=8040): Max retries exceeded with url: /api/demo/sales_order/_stream_load (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8040): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-06-27 16:02:42,369 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_2_1782547362369183628', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '161', 'Content-Encoding': 'gzip'}
+2026-06-27 16:02:42,369 [INFO    ] Stream Load [1/3] label=ddd001_2_1782547362369183628
+2026-06-27 16:02:42,373 [ERROR   ] ❌ 异常: HTTPConnectionPool(host='127.0.0.1', port=8040): Max retries exceeded with url: /api/demo/sales_order/_stream_load (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8040): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-06-27 16:02:42,374 [INFO    ] 🔄 5s 后重试...
+2026-06-27 16:02:47,375 [INFO    ] Stream Load [2/3] label=ddd001_2_1782547362369183628
+2026-06-27 16:02:47,382 [ERROR   ] ❌ 异常: HTTPConnectionPool(host='127.0.0.1', port=8040): Max retries exceeded with url: /api/demo/sales_order/_stream_load (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8040): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-06-27 16:02:47,383 [INFO    ] 🔄 10s 后重试...
+2026-06-27 16:02:57,386 [INFO    ] Stream Load [3/3] label=ddd001_2_1782547362369183628
+2026-06-27 16:02:57,392 [ERROR   ] ❌ 异常: HTTPConnectionPool(host='127.0.0.1', port=8040): Max retries exceeded with url: /api/demo/sales_order/_stream_load (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8040): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-06-27 16:12:47,434 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_0_1782547967433993263', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '314', 'Content-Encoding': 'gzip'}
+2026-06-27 16:12:47,435 [INFO    ] Stream Load [1/3] label=ddd001_0_1782547967433993263
+2026-06-27 16:12:47,443 [ERROR   ] ❌ 异常: HTTPConnectionPool(host='127.0.0.1', port=8040): Max retries exceeded with url: /api/demo/sales_order/_stream_load (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8040): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-06-27 16:12:47,443 [INFO    ] 🔄 5s 后重试...
+2026-06-27 16:12:52,449 [INFO    ] Stream Load [2/3] label=ddd001_0_1782547967433993263
+2026-06-27 16:12:52,456 [ERROR   ] ❌ 异常: HTTPConnectionPool(host='127.0.0.1', port=8040): Max retries exceeded with url: /api/demo/sales_order/_stream_load (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8040): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-06-27 16:12:52,457 [INFO    ] 🔄 10s 后重试...
+2026-06-27 16:30:28,026 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_0_1782549028025960931', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '314', 'Content-Encoding': 'gzip'}
+2026-06-27 16:30:28,026 [INFO    ] Stream Load [1/3] label=ddd001_0_1782549028025960931
+2026-06-27 16:30:28,035 [ERROR   ] ❌ 异常: HTTPConnectionPool(host='127.0.0.1', port=8040): Max retries exceeded with url: /api/demo/sales_order/_stream_load (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8040): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-06-27 16:30:28,035 [INFO    ] 🔄 5s 后重试...
+2026-06-27 16:30:33,039 [INFO    ] Stream Load [2/3] label=ddd001_0_1782549028025960931
+2026-06-27 16:30:33,046 [ERROR   ] ❌ 异常: HTTPConnectionPool(host='127.0.0.1', port=8040): Max retries exceeded with url: /api/demo/sales_order/_stream_load (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8040): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-06-27 16:30:33,047 [INFO    ] 🔄 10s 后重试...
+2026-06-27 16:43:19,125 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_0_1782549799124854089', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '314', 'Content-Encoding': 'gzip'}
+2026-06-27 16:43:19,126 [INFO    ] Stream Load [1/3] label=ddd001_0_1782549799124854089
+2026-06-27 16:43:19,152 [ERROR   ] ❌ 异常: HTTPConnectionPool(host='127.0.0.1', port=8040): Max retries exceeded with url: /api/demo/sales_order/_stream_load (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8040): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-06-27 16:43:19,152 [INFO    ] 🔄 5s 后重试...
+2026-06-27 16:43:24,158 [INFO    ] Stream Load [2/3] label=ddd001_0_1782549799124854089
+2026-06-27 16:43:24,173 [ERROR   ] ❌ 异常: HTTPConnectionPool(host='127.0.0.1', port=8040): Max retries exceeded with url: /api/demo/sales_order/_stream_load (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8040): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-06-27 16:43:24,174 [INFO    ] 🔄 10s 后重试...
+2026-06-27 16:43:34,182 [INFO    ] Stream Load [3/3] label=ddd001_0_1782549799124854089
+2026-06-27 16:43:34,194 [ERROR   ] ❌ 异常: HTTPConnectionPool(host='127.0.0.1', port=8040): Max retries exceeded with url: /api/demo/sales_order/_stream_load (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8040): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-06-27 16:43:34,195 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_1_1782549814195409805', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '321', 'Content-Encoding': 'gzip'}
+2026-06-27 16:43:34,196 [INFO    ] Stream Load [1/3] label=ddd001_1_1782549814195409805
+2026-06-27 16:43:34,207 [ERROR   ] ❌ 异常: HTTPConnectionPool(host='127.0.0.1', port=8040): Max retries exceeded with url: /api/demo/sales_order/_stream_load (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8040): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-06-27 16:43:34,207 [INFO    ] 🔄 5s 后重试...
+2026-06-27 16:53:33,035 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_0_1782550413034973028', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '314', 'Content-Encoding': 'gzip'}
+2026-06-27 16:53:33,036 [INFO    ] Stream Load [1/3] label=ddd001_0_1782550413034973028
+2026-06-27 16:53:33,046 [INFO    ] 跟随重定向到: http://sr:8040/api/demo/sales_order/_stream_load
+2026-06-27 16:53:33,174 [INFO    ] 响应状态码: 200
+2026-06-27 16:53:33,174 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Sat, 27 Jun 2026 08:53:33 GMT', 'Content-Length': '463'}
+2026-06-27 16:53:33,175 [ERROR   ] 完整响应: {'TxnId': 36055, 'Label': 'ddd001_0_1782550413034973028', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 10, 'NumberLoadedRows': 10, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 314, 'LoadTimeMs': 123, 'BeginTxnTimeMs': 20, 'StreamLoadPlanTimeMs': 39, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 25, 'CommitAndPublishTimeMs': 36}
+2026-06-27 16:53:33,175 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-27 16:53:33,175 [INFO    ] ✅ 成功: 10 行, 123ms
+2026-06-27 16:53:33,178 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_1_1782550413177727147', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '321', 'Content-Encoding': 'gzip'}
+2026-06-27 16:53:33,178 [INFO    ] Stream Load [1/3] label=ddd001_1_1782550413177727147
+2026-06-27 16:53:33,185 [INFO    ] 跟随重定向到: http://sr:8040/api/demo/sales_order/_stream_load
+2026-06-27 16:53:33,271 [INFO    ] 响应状态码: 200
+2026-06-27 16:53:33,272 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Sat, 27 Jun 2026 08:53:33 GMT', 'Content-Length': '460'}
+2026-06-27 16:53:33,272 [ERROR   ] 完整响应: {'TxnId': 36056, 'Label': 'ddd001_1_1782550413177727147', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 10, 'NumberLoadedRows': 10, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 321, 'LoadTimeMs': 83, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 3, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 22, 'CommitAndPublishTimeMs': 55}
+2026-06-27 16:53:33,272 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-27 16:53:33,272 [INFO    ] ✅ 成功: 10 行, 83ms
+2026-06-27 16:53:33,274 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_2_1782550413274344093', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '161', 'Content-Encoding': 'gzip'}
+2026-06-27 16:53:33,274 [INFO    ] Stream Load [1/3] label=ddd001_2_1782550413274344093
+2026-06-27 16:53:33,281 [INFO    ] 跟随重定向到: http://sr:8040/api/demo/sales_order/_stream_load
+2026-06-27 16:53:33,372 [INFO    ] 响应状态码: 200
+2026-06-27 16:53:33,372 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Sat, 27 Jun 2026 08:53:33 GMT', 'Content-Length': '458'}
+2026-06-27 16:53:33,373 [ERROR   ] 完整响应: {'TxnId': 36057, 'Label': 'ddd001_2_1782550413274344093', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 2, 'NumberLoadedRows': 2, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 161, 'LoadTimeMs': 88, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 3, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 12, 'CommitAndPublishTimeMs': 71}
+2026-06-27 16:53:33,373 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-27 16:53:33,374 [INFO    ] ✅ 成功: 2 行, 88ms
+2026-06-27 16:54:45,330 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_0_1782550485329947752', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '314', 'Content-Encoding': 'gzip'}
+2026-06-27 16:54:45,331 [INFO    ] Stream Load [1/3] label=ddd001_0_1782550485329947752
+2026-06-27 16:54:45,351 [INFO    ] 跟随重定向到: http://sr:8040/api/demo/sales_order/_stream_load
+2026-06-27 16:54:45,435 [INFO    ] 响应状态码: 200
+2026-06-27 16:54:45,436 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Sat, 27 Jun 2026 08:54:45 GMT', 'Content-Length': '460'}
+2026-06-27 16:54:45,437 [ERROR   ] 完整响应: {'TxnId': 36063, 'Label': 'ddd001_0_1782550485329947752', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 10, 'NumberLoadedRows': 10, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 314, 'LoadTimeMs': 74, 'BeginTxnTimeMs': 3, 'StreamLoadPlanTimeMs': 7, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 35, 'CommitAndPublishTimeMs': 28}
+2026-06-27 16:54:45,438 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-27 16:54:45,438 [INFO    ] ✅ 成功: 10 行, 74ms
+2026-06-27 16:54:45,441 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_1_1782550485440660777', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '321', 'Content-Encoding': 'gzip'}
+2026-06-27 16:54:45,441 [INFO    ] Stream Load [1/3] label=ddd001_1_1782550485440660777
+2026-06-27 16:54:45,451 [INFO    ] 跟随重定向到: http://sr:8040/api/demo/sales_order/_stream_load
+2026-06-27 16:54:45,532 [INFO    ] 响应状态码: 200
+2026-06-27 16:54:45,533 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Sat, 27 Jun 2026 08:54:45 GMT', 'Content-Length': '460'}
+2026-06-27 16:54:45,533 [ERROR   ] 完整响应: {'TxnId': 36064, 'Label': 'ddd001_1_1782550485440660777', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 10, 'NumberLoadedRows': 10, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 321, 'LoadTimeMs': 77, 'BeginTxnTimeMs': 5, 'StreamLoadPlanTimeMs': 6, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 34, 'CommitAndPublishTimeMs': 30}
+2026-06-27 16:54:45,534 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-27 16:54:45,534 [INFO    ] ✅ 成功: 10 行, 77ms
+2026-06-27 16:54:45,536 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_2_1782550485536114637', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '161', 'Content-Encoding': 'gzip'}
+2026-06-27 16:54:45,536 [INFO    ] Stream Load [1/3] label=ddd001_2_1782550485536114637
+2026-06-27 16:54:45,543 [INFO    ] 跟随重定向到: http://sr:8040/api/demo/sales_order/_stream_load
+2026-06-27 16:54:45,640 [INFO    ] 响应状态码: 200
+2026-06-27 16:54:45,641 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Sat, 27 Jun 2026 08:54:45 GMT', 'Content-Length': '458'}
+2026-06-27 16:54:45,641 [ERROR   ] 完整响应: {'TxnId': 36065, 'Label': 'ddd001_2_1782550485536114637', 'Db': 'demo', 'Table': 'sales_order', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 2, 'NumberLoadedRows': 2, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 161, 'LoadTimeMs': 93, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 2, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 17, 'CommitAndPublishTimeMs': 71}
+2026-06-27 16:54:45,641 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-27 16:54:45,642 [INFO    ] ✅ 成功: 2 行, 93ms
+2026-06-27 16:59:18,216 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_0_1782550758167132117', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '37417', 'Content-Encoding': 'gzip'}
+2026-06-27 16:59:18,217 [INFO    ] Stream Load [1/3] label=ddd001_0_1782550758167132117
+2026-06-27 16:59:18,227 [INFO    ] 跟随重定向到: http://sr:8040/api/demo/fact_trade/_stream_load
+2026-06-27 16:59:18,462 [INFO    ] 响应状态码: 200
+2026-06-27 16:59:18,462 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Sat, 27 Jun 2026 08:59:18 GMT', 'Content-Length': '467'}
+2026-06-27 16:59:18,463 [ERROR   ] 完整响应: {'TxnId': 36087, 'Label': 'ddd001_0_1782550758167132117', 'Db': 'demo', 'Table': 'fact_trade', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1000, 'NumberLoadedRows': 1000, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 37417, 'LoadTimeMs': 230, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 8, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 179, 'CommitAndPublishTimeMs': 41}
+2026-06-27 16:59:18,463 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-27 16:59:18,463 [INFO    ] ✅ 成功: 1000 行, 230ms
+2026-06-27 16:59:18,587 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_0_1782550758535134961', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '37276', 'Content-Encoding': 'gzip'}
+2026-06-27 16:59:18,588 [INFO    ] Stream Load [1/3] label=ddd001_0_1782550758535134961
+2026-06-27 16:59:18,594 [INFO    ] 跟随重定向到: http://sr:8040/api/demo/fact_trade/_stream_load
+2026-06-27 16:59:18,811 [INFO    ] 响应状态码: 200
+2026-06-27 16:59:18,812 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Sat, 27 Jun 2026 08:59:18 GMT', 'Content-Length': '467'}
+2026-06-27 16:59:18,812 [ERROR   ] 完整响应: {'TxnId': 36088, 'Label': 'ddd001_0_1782550758535134961', 'Db': 'demo', 'Table': 'fact_trade', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1000, 'NumberLoadedRows': 1000, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 37276, 'LoadTimeMs': 215, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 6, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 187, 'CommitAndPublishTimeMs': 20}
+2026-06-27 16:59:18,812 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-27 16:59:18,813 [INFO    ] ✅ 成功: 1000 行, 215ms
+2026-06-27 16:59:18,932 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_0_1782550758864378237', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '37432', 'Content-Encoding': 'gzip'}
+2026-06-27 16:59:18,933 [INFO    ] Stream Load [1/3] label=ddd001_0_1782550758864378237
+2026-06-27 16:59:18,939 [INFO    ] 跟随重定向到: http://sr:8040/api/demo/fact_trade/_stream_load
+2026-06-27 16:59:19,183 [INFO    ] 响应状态码: 200
+2026-06-27 16:59:19,183 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Sat, 27 Jun 2026 08:59:19 GMT', 'Content-Length': '467'}
+2026-06-27 16:59:19,184 [ERROR   ] 完整响应: {'TxnId': 36089, 'Label': 'ddd001_0_1782550758864378237', 'Db': 'demo', 'Table': 'fact_trade', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1000, 'NumberLoadedRows': 1000, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 37432, 'LoadTimeMs': 241, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 8, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 199, 'CommitAndPublishTimeMs': 31}
+2026-06-27 16:59:19,184 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-27 16:59:19,185 [INFO    ] ✅ 成功: 1000 行, 241ms
+2026-06-27 16:59:19,310 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_0_1782550759253327005', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '37272', 'Content-Encoding': 'gzip'}
+2026-06-27 16:59:19,310 [INFO    ] Stream Load [1/3] label=ddd001_0_1782550759253327005
+2026-06-27 16:59:19,318 [INFO    ] 跟随重定向到: http://sr:8040/api/demo/fact_trade/_stream_load
+2026-06-27 16:59:19,574 [INFO    ] 响应状态码: 200
+2026-06-27 16:59:19,574 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Sat, 27 Jun 2026 08:59:19 GMT', 'Content-Length': '468'}
+2026-06-27 16:59:19,575 [ERROR   ] 完整响应: {'TxnId': 36090, 'Label': 'ddd001_0_1782550759253327005', 'Db': 'demo', 'Table': 'fact_trade', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1000, 'NumberLoadedRows': 1000, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 37272, 'LoadTimeMs': 253, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 11, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 208, 'CommitAndPublishTimeMs': 31}
+2026-06-27 16:59:19,575 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-27 16:59:19,575 [INFO    ] ✅ 成功: 1000 行, 253ms
+2026-06-27 16:59:19,693 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_0_1782550759627001792', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '37359', 'Content-Encoding': 'gzip'}
+2026-06-27 16:59:19,694 [INFO    ] Stream Load [1/3] label=ddd001_0_1782550759627001792
+2026-06-27 16:59:19,706 [INFO    ] 跟随重定向到: http://sr:8040/api/demo/fact_trade/_stream_load
+2026-06-27 16:59:19,993 [INFO    ] 响应状态码: 200
+2026-06-27 16:59:19,993 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Sat, 27 Jun 2026 08:59:19 GMT', 'Content-Length': '467'}
+2026-06-27 16:59:19,994 [ERROR   ] 完整响应: {'TxnId': 36091, 'Label': 'ddd001_0_1782550759627001792', 'Db': 'demo', 'Table': 'fact_trade', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1000, 'NumberLoadedRows': 1000, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 37359, 'LoadTimeMs': 283, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 9, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 237, 'CommitAndPublishTimeMs': 33}
+2026-06-27 16:59:19,994 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-27 16:59:19,994 [INFO    ] ✅ 成功: 1000 行, 283ms
+2026-06-27 16:59:20,126 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_0_1782550760063692155', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '37400', 'Content-Encoding': 'gzip'}
+2026-06-27 16:59:20,127 [INFO    ] Stream Load [1/3] label=ddd001_0_1782550760063692155
+2026-06-27 16:59:20,134 [INFO    ] 跟随重定向到: http://sr:8040/api/demo/fact_trade/_stream_load
+2026-06-27 16:59:20,384 [INFO    ] 响应状态码: 200
+2026-06-27 16:59:20,385 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Sat, 27 Jun 2026 08:59:20 GMT', 'Content-Length': '467'}
+2026-06-27 16:59:20,386 [ERROR   ] 完整响应: {'TxnId': 36092, 'Label': 'ddd001_0_1782550760063692155', 'Db': 'demo', 'Table': 'fact_trade', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1000, 'NumberLoadedRows': 1000, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 37400, 'LoadTimeMs': 246, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 5, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 207, 'CommitAndPublishTimeMs': 31}
+2026-06-27 16:59:20,386 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-27 16:59:20,386 [INFO    ] ✅ 成功: 1000 行, 246ms
+2026-06-27 16:59:20,494 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_0_1782550760444060160', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '37398', 'Content-Encoding': 'gzip'}
+2026-06-27 16:59:20,495 [INFO    ] Stream Load [1/3] label=ddd001_0_1782550760444060160
+2026-06-27 16:59:20,503 [INFO    ] 跟随重定向到: http://sr:8040/api/demo/fact_trade/_stream_load
+2026-06-27 16:59:20,785 [INFO    ] 响应状态码: 200
+2026-06-27 16:59:20,786 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Sat, 27 Jun 2026 08:59:20 GMT', 'Content-Length': '467'}
+2026-06-27 16:59:20,786 [ERROR   ] 完整响应: {'TxnId': 36093, 'Label': 'ddd001_0_1782550760444060160', 'Db': 'demo', 'Table': 'fact_trade', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1000, 'NumberLoadedRows': 1000, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 37398, 'LoadTimeMs': 280, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 6, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 233, 'CommitAndPublishTimeMs': 37}
+2026-06-27 16:59:20,787 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-27 16:59:20,787 [INFO    ] ✅ 成功: 1000 行, 280ms
+2026-06-27 16:59:20,870 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_1_1782550760813043571', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '37360', 'Content-Encoding': 'gzip'}
+2026-06-27 16:59:20,871 [INFO    ] Stream Load [1/3] label=ddd001_1_1782550760813043571
+2026-06-27 16:59:20,876 [INFO    ] 跟随重定向到: http://sr:8040/api/demo/fact_trade/_stream_load
+2026-06-27 16:59:21,108 [INFO    ] 响应状态码: 200
+2026-06-27 16:59:21,109 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Sat, 27 Jun 2026 08:59:21 GMT', 'Content-Length': '467'}
+2026-06-27 16:59:21,110 [ERROR   ] 完整响应: {'TxnId': 36094, 'Label': 'ddd001_1_1782550760813043571', 'Db': 'demo', 'Table': 'fact_trade', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1000, 'NumberLoadedRows': 1000, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 37360, 'LoadTimeMs': 229, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 7, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 199, 'CommitAndPublishTimeMs': 20}
+2026-06-27 16:59:21,110 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-27 16:59:21,110 [INFO    ] ✅ 成功: 1000 行, 229ms
+2026-06-27 16:59:21,197 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_2_1782550761137579744', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '37430', 'Content-Encoding': 'gzip'}
+2026-06-27 16:59:21,197 [INFO    ] Stream Load [1/3] label=ddd001_2_1782550761137579744
+2026-06-27 16:59:21,203 [INFO    ] 跟随重定向到: http://sr:8040/api/demo/fact_trade/_stream_load
+2026-06-27 16:59:21,449 [INFO    ] 响应状态码: 200
+2026-06-27 16:59:21,450 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Sat, 27 Jun 2026 08:59:21 GMT', 'Content-Length': '467'}
+2026-06-27 16:59:21,450 [ERROR   ] 完整响应: {'TxnId': 36095, 'Label': 'ddd001_2_1782550761137579744', 'Db': 'demo', 'Table': 'fact_trade', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1000, 'NumberLoadedRows': 1000, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 37430, 'LoadTimeMs': 243, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 4, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 205, 'CommitAndPublishTimeMs': 31}
+2026-06-27 16:59:21,450 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-27 16:59:21,450 [INFO    ] ✅ 成功: 1000 行, 243ms
+2026-06-27 16:59:21,519 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_3_1782550761471045023', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '37408', 'Content-Encoding': 'gzip'}
+2026-06-27 16:59:21,520 [INFO    ] Stream Load [1/3] label=ddd001_3_1782550761471045023
+2026-06-27 16:59:21,529 [INFO    ] 跟随重定向到: http://sr:8040/api/demo/fact_trade/_stream_load
+2026-06-27 16:59:21,747 [INFO    ] 响应状态码: 200
+2026-06-27 16:59:21,747 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Sat, 27 Jun 2026 08:59:21 GMT', 'Content-Length': '467'}
+2026-06-27 16:59:21,748 [ERROR   ] 完整响应: {'TxnId': 36096, 'Label': 'ddd001_3_1782550761471045023', 'Db': 'demo', 'Table': 'fact_trade', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1000, 'NumberLoadedRows': 1000, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 37408, 'LoadTimeMs': 215, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 4, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 176, 'CommitAndPublishTimeMs': 31}
+2026-06-27 16:59:21,748 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-27 16:59:21,748 [INFO    ] ✅ 成功: 1000 行, 215ms
+2026-06-27 16:59:21,827 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_4_1782550761768318237', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '37488', 'Content-Encoding': 'gzip'}
+2026-06-27 16:59:21,827 [INFO    ] Stream Load [1/3] label=ddd001_4_1782550761768318237
+2026-06-27 16:59:21,834 [INFO    ] 跟随重定向到: http://sr:8040/api/demo/fact_trade/_stream_load
+2026-06-27 16:59:22,087 [INFO    ] 响应状态码: 200
+2026-06-27 16:59:22,088 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Sat, 27 Jun 2026 08:59:22 GMT', 'Content-Length': '467'}
+2026-06-27 16:59:22,088 [ERROR   ] 完整响应: {'TxnId': 36097, 'Label': 'ddd001_4_1782550761768318237', 'Db': 'demo', 'Table': 'fact_trade', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1000, 'NumberLoadedRows': 1000, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 37488, 'LoadTimeMs': 250, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 4, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 208, 'CommitAndPublishTimeMs': 36}
+2026-06-27 16:59:22,088 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-27 16:59:22,089 [INFO    ] ✅ 成功: 1000 行, 250ms
+2026-06-27 16:59:22,175 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_5_1782550762113281815', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '37296', 'Content-Encoding': 'gzip'}
+2026-06-27 16:59:22,176 [INFO    ] Stream Load [1/3] label=ddd001_5_1782550762113281815
+2026-06-27 16:59:22,183 [INFO    ] 跟随重定向到: http://sr:8040/api/demo/fact_trade/_stream_load
+2026-06-27 16:59:22,448 [INFO    ] 响应状态码: 200
+2026-06-27 16:59:22,448 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Sat, 27 Jun 2026 08:59:22 GMT', 'Content-Length': '467'}
+2026-06-27 16:59:22,449 [ERROR   ] 完整响应: {'TxnId': 36098, 'Label': 'ddd001_5_1782550762113281815', 'Db': 'demo', 'Table': 'fact_trade', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1000, 'NumberLoadedRows': 1000, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 37296, 'LoadTimeMs': 262, 'BeginTxnTimeMs': 2, 'StreamLoadPlanTimeMs': 7, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 220, 'CommitAndPublishTimeMs': 32}
+2026-06-27 16:59:22,449 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-27 16:59:22,449 [INFO    ] ✅ 成功: 1000 行, 262ms
+2026-06-27 16:59:22,538 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_6_1782550762472977446', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '37475', 'Content-Encoding': 'gzip'}
+2026-06-27 16:59:22,539 [INFO    ] Stream Load [1/3] label=ddd001_6_1782550762472977446
+2026-06-27 16:59:22,545 [INFO    ] 跟随重定向到: http://sr:8040/api/demo/fact_trade/_stream_load
+2026-06-27 16:59:22,791 [INFO    ] 响应状态码: 200
+2026-06-27 16:59:22,792 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Sat, 27 Jun 2026 08:59:22 GMT', 'Content-Length': '467'}
+2026-06-27 16:59:22,792 [ERROR   ] 完整响应: {'TxnId': 36099, 'Label': 'ddd001_6_1782550762472977446', 'Db': 'demo', 'Table': 'fact_trade', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1000, 'NumberLoadedRows': 1000, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 37475, 'LoadTimeMs': 243, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 9, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 210, 'CommitAndPublishTimeMs': 21}
+2026-06-27 16:59:22,793 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-27 16:59:22,793 [INFO    ] ✅ 成功: 1000 行, 243ms
+2026-06-27 16:59:22,873 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_7_1782550762821651068', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '37315', 'Content-Encoding': 'gzip'}
+2026-06-27 16:59:22,874 [INFO    ] Stream Load [1/3] label=ddd001_7_1782550762821651068
+2026-06-27 16:59:22,880 [INFO    ] 跟随重定向到: http://sr:8040/api/demo/fact_trade/_stream_load
+2026-06-27 16:59:23,134 [INFO    ] 响应状态码: 200
+2026-06-27 16:59:23,134 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Sat, 27 Jun 2026 08:59:23 GMT', 'Content-Length': '467'}
+2026-06-27 16:59:23,135 [ERROR   ] 完整响应: {'TxnId': 36100, 'Label': 'ddd001_7_1782550762821651068', 'Db': 'demo', 'Table': 'fact_trade', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1000, 'NumberLoadedRows': 1000, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 37315, 'LoadTimeMs': 250, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 5, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 209, 'CommitAndPublishTimeMs': 34}
+2026-06-27 16:59:23,135 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-27 16:59:23,136 [INFO    ] ✅ 成功: 1000 行, 250ms
+2026-06-27 16:59:23,225 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_8_1782550763162462565', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '37331', 'Content-Encoding': 'gzip'}
+2026-06-27 16:59:23,225 [INFO    ] Stream Load [1/3] label=ddd001_8_1782550763162462565
+2026-06-27 16:59:23,232 [INFO    ] 跟随重定向到: http://sr:8040/api/demo/fact_trade/_stream_load
+2026-06-27 16:59:23,454 [INFO    ] 响应状态码: 200
+2026-06-27 16:59:23,455 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Sat, 27 Jun 2026 08:59:23 GMT', 'Content-Length': '467'}
+2026-06-27 16:59:23,455 [ERROR   ] 完整响应: {'TxnId': 36101, 'Label': 'ddd001_8_1782550763162462565', 'Db': 'demo', 'Table': 'fact_trade', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1000, 'NumberLoadedRows': 1000, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 37331, 'LoadTimeMs': 219, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 5, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 181, 'CommitAndPublishTimeMs': 30}
+2026-06-27 16:59:23,455 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-27 16:59:23,455 [INFO    ] ✅ 成功: 1000 行, 219ms
+2026-06-27 16:59:23,534 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_9_1782550763477065181', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '37457', 'Content-Encoding': 'gzip'}
+2026-06-27 16:59:23,534 [INFO    ] Stream Load [1/3] label=ddd001_9_1782550763477065181
+2026-06-27 16:59:23,539 [INFO    ] 跟随重定向到: http://sr:8040/api/demo/fact_trade/_stream_load
+2026-06-27 16:59:23,745 [INFO    ] 响应状态码: 200
+2026-06-27 16:59:23,746 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Sat, 27 Jun 2026 08:59:23 GMT', 'Content-Length': '467'}
+2026-06-27 16:59:23,746 [ERROR   ] 完整响应: {'TxnId': 36102, 'Label': 'ddd001_9_1782550763477065181', 'Db': 'demo', 'Table': 'fact_trade', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1000, 'NumberLoadedRows': 1000, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 37457, 'LoadTimeMs': 203, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 5, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 178, 'CommitAndPublishTimeMs': 19}
+2026-06-27 16:59:23,747 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-27 16:59:23,747 [INFO    ] ✅ 成功: 1000 行, 203ms
+2026-06-27 16:59:23,818 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_10_1782550763767196853', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '37353', 'Content-Encoding': 'gzip'}
+2026-06-27 16:59:23,820 [INFO    ] Stream Load [1/3] label=ddd001_10_1782550763767196853
+2026-06-27 16:59:23,825 [INFO    ] 跟随重定向到: http://sr:8040/api/demo/fact_trade/_stream_load
+2026-06-27 16:59:24,056 [INFO    ] 响应状态码: 200
+2026-06-27 16:59:24,056 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Sat, 27 Jun 2026 08:59:24 GMT', 'Content-Length': '468'}
+2026-06-27 16:59:24,057 [ERROR   ] 完整响应: {'TxnId': 36103, 'Label': 'ddd001_10_1782550763767196853', 'Db': 'demo', 'Table': 'fact_trade', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1000, 'NumberLoadedRows': 1000, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 37353, 'LoadTimeMs': 228, 'BeginTxnTimeMs': 0, 'StreamLoadPlanTimeMs': 9, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 184, 'CommitAndPublishTimeMs': 33}
+2026-06-27 16:59:24,057 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-27 16:59:24,057 [INFO    ] ✅ 成功: 1000 行, 228ms
+2026-06-27 16:59:24,145 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_11_1782550764084764431', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '37370', 'Content-Encoding': 'gzip'}
+2026-06-27 16:59:24,146 [INFO    ] Stream Load [1/3] label=ddd001_11_1782550764084764431
+2026-06-27 16:59:24,153 [INFO    ] 跟随重定向到: http://sr:8040/api/demo/fact_trade/_stream_load
+2026-06-27 16:59:24,407 [INFO    ] 响应状态码: 200
+2026-06-27 16:59:24,408 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Sat, 27 Jun 2026 08:59:24 GMT', 'Content-Length': '468'}
+2026-06-27 16:59:24,408 [ERROR   ] 完整响应: {'TxnId': 36104, 'Label': 'ddd001_11_1782550764084764431', 'Db': 'demo', 'Table': 'fact_trade', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1000, 'NumberLoadedRows': 1000, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 37370, 'LoadTimeMs': 250, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 5, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 210, 'CommitAndPublishTimeMs': 33}
+2026-06-27 16:59:24,409 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-27 16:59:24,409 [INFO    ] ✅ 成功: 1000 行, 250ms
+2026-06-27 16:59:24,509 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_12_1782550764435009080', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '37421', 'Content-Encoding': 'gzip'}
+2026-06-27 16:59:24,510 [INFO    ] Stream Load [1/3] label=ddd001_12_1782550764435009080
+2026-06-27 16:59:24,517 [INFO    ] 跟随重定向到: http://sr:8040/api/demo/fact_trade/_stream_load
+2026-06-27 16:59:24,767 [INFO    ] 响应状态码: 200
+2026-06-27 16:59:24,768 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Sat, 27 Jun 2026 08:59:24 GMT', 'Content-Length': '468'}
+2026-06-27 16:59:24,768 [ERROR   ] 完整响应: {'TxnId': 36105, 'Label': 'ddd001_12_1782550764435009080', 'Db': 'demo', 'Table': 'fact_trade', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1000, 'NumberLoadedRows': 1000, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 37421, 'LoadTimeMs': 247, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 5, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 207, 'CommitAndPublishTimeMs': 33}
+2026-06-27 16:59:24,769 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-27 16:59:24,769 [INFO    ] ✅ 成功: 1000 行, 247ms
+2026-06-27 16:59:24,849 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_13_1782550764790902066', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '37218', 'Content-Encoding': 'gzip'}
+2026-06-27 16:59:24,850 [INFO    ] Stream Load [1/3] label=ddd001_13_1782550764790902066
+2026-06-27 16:59:24,855 [INFO    ] 跟随重定向到: http://sr:8040/api/demo/fact_trade/_stream_load
+2026-06-27 16:59:25,069 [INFO    ] 响应状态码: 200
+2026-06-27 16:59:25,070 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Sat, 27 Jun 2026 08:59:25 GMT', 'Content-Length': '468'}
+2026-06-27 16:59:25,070 [ERROR   ] 完整响应: {'TxnId': 36106, 'Label': 'ddd001_13_1782550764790902066', 'Db': 'demo', 'Table': 'fact_trade', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1000, 'NumberLoadedRows': 1000, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 37218, 'LoadTimeMs': 211, 'BeginTxnTimeMs': 1, 'StreamLoadPlanTimeMs': 4, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 184, 'CommitAndPublishTimeMs': 21}
+2026-06-27 16:59:25,071 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-27 16:59:25,071 [INFO    ] ✅ 成功: 1000 行, 211ms
+2026-06-27 16:59:25,184 [INFO    ] 请求头: {'Expect': '100-continue', 'format': 'json', 'label': 'ddd001_14_1782550765098850798', 'max_filter_ratio': '0.1', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '37443', 'Content-Encoding': 'gzip'}
+2026-06-27 16:59:25,185 [INFO    ] Stream Load [1/3] label=ddd001_14_1782550765098850798
+2026-06-27 16:59:25,193 [INFO    ] 跟随重定向到: http://sr:8040/api/demo/fact_trade/_stream_load
+2026-06-27 16:59:25,524 [INFO    ] 响应状态码: 200
+2026-06-27 16:59:25,525 [INFO    ] 响应头: {'Content-Type': 'application/json', 'Date': 'Sat, 27 Jun 2026 08:59:25 GMT', 'Content-Length': '468'}
+2026-06-27 16:59:25,525 [ERROR   ] 完整响应: {'TxnId': 36107, 'Label': 'ddd001_14_1782550765098850798', 'Db': 'demo', 'Table': 'fact_trade', 'Status': 'Success', 'Message': 'OK', 'NumberTotalRows': 1000, 'NumberLoadedRows': 1000, 'NumberFilteredRows': 0, 'NumberUnselectedRows': 0, 'LoadBytes': 37443, 'LoadTimeMs': 327, 'BeginTxnTimeMs': 5, 'StreamLoadPlanTimeMs': 9, 'ReadDataTimeMs': 0, 'WriteDataTimeMs': 280, 'CommitAndPublishTimeMs': 31}
+2026-06-27 16:59:25,525 [ERROR   ] 获取错误日志失败: 'ErrorURL'
+2026-06-27 16:59:25,526 [INFO    ] ✅ 成功: 1000 行, 327ms

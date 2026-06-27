@@ -1,19 +1,33 @@
 version: '3.8'
 
+# ===== 显式定义网络，所有服务加入同一网络 =====
+networks:
+  data-platform:
+    driver: bridge
+
 services:
+  # ==========================================
+  # 1. StarRocks (All-in-One 模式，适合开发)
+  # ==========================================
   starrocks:
     image: starrocks/allin1-ubuntu:latest
     container_name: sr
     hostname: starrocks
     ports:
-      - "9030:9030"
-      - "8030:8030"
-      - "8040:8040"
+      - "9030:9030"   # MySQL 协议端口
+      - "8030:8030"   # HTTP Web UI
+      - "8040:8040"   # BE 心跳端口
     volumes:
       - sr_data:/data
     environment:
       - STARROCKS_HOME=/data
+      - MYSQL_PWD=root
+    networks:
+      - data-platform
 
+  # ==========================================
+  # 2. 业务 MySQL (开启 Binlog，供 CDC 使用)
+  # ==========================================
   mysql:
     image: mysql:8.0
     container_name: mysql
@@ -26,21 +40,19 @@ services:
     volumes:
       - mysql_data:/var/lib/mysql
       - ./init:/docker-entrypoint-initdb.d
+    # 关键：开启 Binlog (MySQL 8.0 默认开启，但需指定格式为 ROW)
+    command: >
+      --server-id=1
+      --log-bin=mysql-bin
+      --binlog-format=ROW
+      --binlog-row-image=FULL
+      --expire-logs-days=7
+    networks:
+      - data-platform
 
-  kafka:
-    image: confluentinc/cp-kafka:7.5.0
-    container_name: kafka
-    hostname: kafka
-    ports:
-      - "9092:9092"
-    environment:
-      KAFKA_BROKER_ID: 1
-      KAFKA_ZOOKEEPER_CONNECT: zookeeper:2181
-      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://localhost:9092
-      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
-    depends_on:
-      - zookeeper
-
+  # ==========================================
+  # 3. Zookeeper (Kafka 依赖 + DolphinScheduler 复用)
+  # ==========================================
   zookeeper:
     image: confluentinc/cp-zookeeper:7.5.0
     container_name: zookeeper
@@ -50,7 +62,32 @@ services:
     environment:
       ZOOKEEPER_CLIENT_PORT: 2181
       ZOOKEEPER_TICK_TIME: 2000
+    networks:
+      - data-platform
 
+  # ==========================================
+  # 4. Kafka (消息队列)
+  # ==========================================
+  kafka:
+    image: confluentinc/cp-kafka:7.5.0
+    container_name: kafka
+    hostname: kafka
+    ports:
+      - "9092:9092"
+    environment:
+      KAFKA_BROKER_ID: 1
+      KAFKA_ZOOKEEPER_CONNECT: zookeeper:2181
+      # 🔥 关键修改：容器内部用服务名 "kafka"，主机用 localhost
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+    depends_on:
+      - zookeeper
+    networks:
+      - data-platform
+
+  # ==========================================
+  # 5. Redis (查询缓存)
+  # ==========================================
   redis:
     image: redis:7-alpine
     container_name: redis
@@ -58,7 +95,12 @@ services:
     ports:
       - "6379:6379"
     command: redis-server --maxmemory 512mb --maxmemory-policy allkeys-lru
+    networks:
+      - data-platform
 
+  # ==========================================
+  # 6. Qdrant (向量数据库)
+  # ==========================================
   qdrant:
     image: qdrant/qdrant:v1.7.4
     container_name: qdrant
@@ -68,6 +110,22 @@ services:
       - "6334:6334"
     volumes:
       - qdrant_storage:/qdrant/storage
+    networks:
+      - data-platform
+
+  ds-standalone:
+    image: apache/dolphinscheduler-standalone-server:3.2.0
+    container_name: ds-standalone
+    hostname: ds-standalone
+    ports:
+      - "12345:12345"
+    environment:
+      - TZ=Asia/Shanghai
+    networks:
+      - data-platform
+    volumes:
+      - ./scripts:/scripts
+
 
 volumes:
   sr_data:

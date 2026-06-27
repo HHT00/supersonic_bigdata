@@ -16,7 +16,7 @@ import requests
 #mysql配置
 
 MYSQL_CONF = {
-    "host": "127.0.0.1",
+    "host": "mysql",
     "port": 3306,
     "user": "root",
     "password": "supersonic",
@@ -27,7 +27,7 @@ MYSQL_CONF = {
 
 #starrocks配置
 STARROCKS_CONF = {
-    "http_host": "127.0.0.1",
+    "http_host": "sr",
     "http_port": 8030,
     "user": "load_user",
     "password": "load123",
@@ -121,7 +121,7 @@ class mysql_to_StarRocks():
             if should_close and conn:  # 只有当连接是内部创建时，才进行关闭操作
                 conn.close()
 
-    def _stream_rows(self,table:str,columns:List[str],platform_id:int,where:str="1=1",last_id:int =0,batch_size:int = 3)->Generator[Dict[str,Any],None,None]:
+    def _stream_rows(self,table:str,columns:List[str],platform_id:int,where:str="1=1",last_id:int =0,batch_size:int = 1000)->Generator[Dict[str,Any],None,None]:
         """" 分批读取mysql数据,table是表名，columns是表格里的字段集合，batch_size是一次取多少数据"""
         if table not in ALLOWED_TABLES:
             raise ValueError(f"table {table} is not allowed")
@@ -199,8 +199,26 @@ class mysql_to_StarRocks():
             try:
                 logger.info(f"Stream Load [{attempt}/{self.conf['max_retries']}] label={label}")
                 resp = self.session.put(
-                    url, data=data, headers=headers, auth=auth, timeout=(30, 300)
+                    url, data=data, headers=headers, auth=auth,
+                    timeout=(30, 300), allow_redirects=False
                 )
+
+                # 处理 307 重定向
+                if resp.status_code == 307:
+                    location = resp.headers.get('Location')
+                    if location:
+                        # 将 location 中的 127.0.0.1 替换为真正的服务名
+                        location = location.replace('127.0.0.1', self.sr_conf['http_host'])
+                        logger.info(f"跟随重定向到: {location}")
+                        # 向真正的 BE 发送请求
+                        resp = self.session.put(
+                            location, data=data, headers=headers, auth=auth,
+                            timeout=(30, 300)
+                        )
+                    else:
+                        logger.error("重定向响应缺少 Location 头")
+                        return {"ok": False, "rows": 0, "detail": {"Message": "No Location header"}}
+
                 # 打印响应状态码和响应头
                 logger.info(f"响应状态码: {resp.status_code}")
                 logger.info(f"响应头: {dict(resp.headers)}")
